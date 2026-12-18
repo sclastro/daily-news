@@ -1,311 +1,4 @@
 {
-  "2026-09-20": {
-    "hk": {
-      "categoryName": "本地新聞（香港）",
-      "articles": [
-        {
-          "title": "全城今別董建華- 香港 - 大公文匯網",
-          "summary": "全城今別董建華- 香港  大公文匯網",
-          "source": "Google News HK",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tV2Mxci1UdDl3Yk9PdldwbHNTa2ZLb2JJanI5TUZEdlVOUXBPeHB4LXVqRVRKUUNreVhwaElaM1Flc19EanJWcGdMdnBzVV9jQ2lLYl9jSDd5em8tcE9ic0hPMUtrd3BQcnV6WTNGZmw?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 23:45:02 GMT"
-        },
-        {
-          "title": "市民抗議美政客藉黎智英案污衊抹黑- 香港 - 香港文匯報",
-          "summary": "市民抗議美政客藉黎智英案污衊抹黑- 香港  香港文匯報",
-          "source": "Google News HK",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBMzd1S0tkeFpocUFuQnpQNFhDUzY2cnBEY1BUYi1fQU1NR3JIZEZ4UHJhSXp3Mjgwa1JZdGlMcnAwMlo4WmtYWURNLUN0cXd0WEJLd3ZDVTNnWmp5S1JhektZRU1KdW10RVhsWlNER05IdGRmUlBZ?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 20:24:06 GMT"
-        },
-        {
-          "title": "全港18區設「亞運觀賞站」 - 大公文匯網",
-          "summary": "全港18區設「亞運觀賞站」  大公文匯網",
-          "source": "Google News HK",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vWUlQU1NzOVhUX1dmcWQzZ1BBVU1jTkJWd0gwX0dGUFUwRTE2YVpHMXozMmJRdVlDQVNHNFVtTnJqUENmRGdiamtNVzNkN1J2T3BIUVo1NWpvcVBhZDE1YjdzVWZFMTNwRU8wRHIwU2twbXpO?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 20:20:20 GMT"
-        },
-        {
-          "title": "訴說演變與故事 「築夢啟德」 講座香港新聞博覽館舉行 - bastillepost.com",
-          "summary": "訴說演變與故事 「築夢啟德」 講座香港新聞博覽館舉行  bastillepost.com",
-          "source": "Google News HK",
-          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOb0hqbjN3dnYyU3Z0NEE3YlE2NXpUbjNQZTdSWGNMY0lmZWJRT2hNbVRpZlNhcEYyMUM1Z1BFNE5udy1FbDI0VDZJajlTODR3cTZVUEt2SWtWZVVqTkl3U3pvdUJMMzJ0eFhpYTFwN3ZteEc1eWJvYXpWbjlHbXRkV1p3X1J3S3YyRE0yY3o3NjRqVjBzMEF1RWU4N3YxcEpSOWNlc1FhSnVkaEluYnZ4dmFERVJwUDVXVFN4LXd3NEp1OXg1dlhQM3BPMjVkS2F5cl9DRmI3dFZVRncwNXdkRVJnU0J4c3pHbVBtM1ViZ3dxdkIzbnN1dGYwb1hiei1vcDRIWVJ4OXVrR25Kd2tsc2U2aXJKZUtrbmxqMWx3cXI4R1BoOHBXTTBEQWlwT3JDTVRHOU1WZmZpbFIyRE8zTHpRREJON2piczhGSS1RaENvbTlqdzUydHdFM25aVlN4WVNVdC01NHM1bEpGQWJXRA?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 15:06:39 GMT"
-        },
-        {
-          "title": "香港政府新聞網- 粵艇南下料10月實施 - news.gov.hk",
-          "summary": "香港政府新聞網- 粵艇南下料10月實施  news.gov.hk",
-          "source": "Google News HK",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uclVJNmVkYmlLT3pVcFhreXZjWlRJc05XYWxDM2NsM0RST3NnUUV4Vk9VRHU3dUNHU080djJXV1pMdG5XSTQ4dG5RbGdaejNiMXJKdW5qVUJRa2FLSEdCbE1PLXU2WEsxWkd6WFY4T0RXTTRnYlE1UQ?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 11:58:50 GMT"
-        },
-        {
-          "title": "增加公營房屋供應 取締劣質劏房 - 紫荊網",
-          "summary": "增加公營房屋供應 取締劣質劏房  紫荊網",
-          "source": "Google News HK",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbmlJaWI0b0dVUHZJRTg1d0RNcnhTNTlubWUyYlZhY21SYnc5ZlNQdngxbmZmQWJqbzJIUnBoTWNHd19OS0ZEMVRZdEFlUkRMdFJyb093N0hOM2I2SHNBS0VBVWFPUjRLbHJWa1gxSVpFRy11N0VGQUs2WE1BX2RidUZJd0RNaGU2aVhZWnVzelY?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 14:14:36 GMT"
-        },
-        {
-          "title": "香港政府新聞網- 大灣區律師執業考試順利舉行 - news.gov.hk",
-          "summary": "香港政府新聞網- 大灣區律師執業考試順利舉行  news.gov.hk",
-          "source": "Google News HK",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LeDg2U1hLYlVrZE1DaGdvX2ZuU2JJejVpdGxFSUcxVVpXbGRXMjcyZ3d6VGlQd3dmNEVJVHNpQm43MndHWjJEV29ldkJrelZMX3Zad3ZDdUw3RUxOYlFfVmJRR3duaVNERGlCTXhYZmUxSGNoNl9DZg?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 13:54:37 GMT"
-        },
-        {
-          "title": "粵艇南下料10月實施 - 紫荊網",
-          "summary": "粵艇南下料10月實施  紫荊網",
-          "source": "Google News HK",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRnFuMTZub2dEcjRRSzBhZTZ3TjhnSjlCMG1ZLTVVb3lvLXhHbmYwQlZ0T09pYTRmbUliMVJyZkxsYkNnYmNqX1kzV3NtcHdsUWFhc0dub2NvMDFKX1gxTHVxNDJya0RBVkhhTEw3c2JNUzVWX2VYdVBCamRZQmhTakJDVDM3c2U1T2xlTmVVbF8?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 13:58:21 GMT"
-        }
-      ]
-    },
-    "world": {
-      "categoryName": "國際新聞",
-      "articles": [
-        {
-          "title": "胡塞武裝稱他們用彈道飛彈瞄準沙烏地阿拉伯首都",
-          "summary": "據報道，週六利雅德機場的一個油庫遭到襲擊，導致航班延誤，沙烏地阿拉伯稱擊落了一枚瞄準首都的彈道飛彈。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwly5d9v7r43o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sat, 19 Sep 2026 23:49:26 GMT"
-        },
-        {
-          "title": "北約歡迎格陵蘭島協議，川普稱該協議將賦予美國“永久安全控制權”",
-          "summary": "在唐納德·川普幾個月來威脅吞併該領土後，丹麥和美國達成協議。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c63d7lexyym1o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sat, 19 Sep 2026 23:00:27 GMT"
-        },
-        {
-          "title": "我們的班主任是施虐者。我们联手伸张正义——现在我们结婚了",
-          "summary": "學生們在墜入愛河之前花了數年時間收集針對印尼校長的證據。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cg4d9vly636o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sat, 19 Sep 2026 23:01:38 GMT"
-        },
-        {
-          "title": "川普禁止一些媒體後，記者被拒絕進入白宮",
-          "summary": "據媒體報道，CNN、MS NOW 和 Politico 記者的白宮記者證被沒收。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cj4gklz9dxplo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sat, 19 Sep 2026 19:13:49 GMT"
-        },
-        {
-          "title": "文化寶藏被戰爭摧毀，人們尋求正義",
-          "summary": "世界各地衝突不斷，文化古蹟遭到破壞。這些人正在與之抗爭。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvgy1q2k2z0o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sat, 19 Sep 2026 23:18:18 GMT"
-        },
-        {
-          "title": "川普稱美國將組成「人工智慧部隊」並任命人工智慧沙皇",
-          "summary": "在有關新興技術的警告之際，總統表示，他的政府「不會以任何方式阻礙或扼殺經濟成長」。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqlykr2vrv04o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sat, 19 Sep 2026 21:01:56 GMT"
-        },
-        {
-          "title": "媽媽的赤腳比賽引發了關於印度教育危機的爭論",
-          "summary": "這位47歲的寡婦毫無準備，穿著人字拖跑了3公里，試圖確保女兒的未來。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw62m6z7m7zjo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sat, 19 Sep 2026 23:18:06 GMT"
-        },
-        {
-          "title": "並非所有人工智慧工作者都認為這項技術會殺死所有人",
-          "summary": "在文字交流和對話中，多名曾在領先公司工作過的人對這些警告表示懷疑。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y7qj54klpo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sat, 19 Sep 2026 23:01:57 GMT"
-        }
-      ]
-    },
-    "finance": {
-      "categoryName": "財經新聞",
-      "articles": [
-        {
-          "title": "中秋前台股怎麼玩？封關日法人作帳行情解析阿里巴巴9月22日股東大會＋雲棲大會同步登場！Meta Connect 2026九月23日登場！台灣油價凍漲｜投資早知道 - Yahoo股市",
-          "summary": "中秋前台股怎麼玩？封關日法人作帳行情解析阿里巴巴9月22日股東大會＋雲棲大會同步登場！Meta Connect 2026九月23日登場！台灣油價凍漲｜投資早知道  Yahoo股市",
-          "source": "Google News 財經",
-          "url": "https://news.google.com/rss/articles/CBMisgZBVV95cUxQdDY3QWFYTlZ5ZnFmYnl4NTk3RmVKZG9WRFVYaVQzTDhDbWdnNXlxMXA3dFdRU2F1SHZlOVkxMXUzWEpVVEY3Y2NPWnVWMF9MOUxTWUdQLWQxVzBmVm5SckY1YlM1bnl3ZEtiU2I2VzNiZXF1YWhKelV5T0VsN0FUOGNxREI0OFJEZ1dhMnFQM0NjN1NueVhvd1o1d0t1NWgxOGFsOEF0NDhoRzdiQW1sejItSG5LaWZSNDJQaFVyUFRpTUFPY3VnOVhmSkZxVG9UZzFONzUzMkswMVJ0R0I0dkx2NXFHUmJaaDZGQjRJeEhSZnVyTVJtaTZJekgwY3ZENUh3OFZ4QXF1Vl9qU3lPdnJwWnJ5ZWNsNHd0VzNmVkhDMm05aHc3SU9kSlVlUE0tUkJkQTctMTUteVVEdW9Mc1JsamwtU2o2cl95WnUxRDktZTZ0VzE4QUU2ZXBPS29uNVo2RThOUHBDb0RCcGZObXA3d1dvaHQ3WkZUaG1lV1NfTWxvNWh0MEdGMTB5b1dUR1M0dUt3c2I3Qzc4aHZmbDlDTkRRNU05QVBZb0Y3Z1dsWU1fV1hfS1RKbXl4cVVHSlhPVTdZUk1hVVBpd3doY29iRVRXZzl2ek5rWFh5RXFfbzBtRE9KNUNsemlHMUFQVEZ5WVZPX3hNZXdrZ0t3a0FETENGT0x1Yl85MDdYSEtWN1ZSZzFZNGs5SGNhb0xvM0lWcGx2U2V2OFl0SGphOVVqNTZzeWpST2gzZzMzT1ZaWGVDN0JQeW1MUnhhMm5SYlRXbVFrczVfNHRwSTRNMXZTclVjOEpqdGNDeEtoZ0dsSFVhOFgzcjFoR0RrZkFiWDZlRU9LcjI1b2tRT0RhZDA1TkI3MHRHOTJmaWNLTU5pekw1Z2UxVHRhN19NQzEwNWk0ZGdYazlIRFloN09OSXA5ejhBVzdJR2Zfd2VuNDRqa0huZzNBei0wS0JkYzRUOFlHMTM2MDVnUXNVellhYVc2WnNSNG1MU2pZV3ROTF9Ia2xhQkZSYjhNYS1TdEllWEZQZnItbnhCRS0zSDBodjQ3bWx4cThWa1llTmJyNVoyQQ?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 13:35:43 GMT"
-        },
-        {
-          "title": "如今幾乎不可能出售公寓單位：「我覺得被困住了」",
-          "summary": "出售公寓單位對許多人來說已經成為一個挑戰，因為即使房屋的價格較低，買家也會對承擔不斷上漲的管理費的前景感到恐懼。",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/its-almost-impossible-to-sell-a-condo-these-days-i-feel-trapped-1f96ce37?mod=mw_rss_topstories",
-          "publishedAt": "Sat, 19 Sep 2026 18:57:00 GMT"
-        },
-        {
-          "title": "90% 的退休人員對他們的儲蓄做出了錯誤的估計",
-          "summary": "您花錢的順序會對您的納稅和您的生活享受產生影響。",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/90-of-retirees-are-making-this-miscalculation-with-their-savings-feb9db79?mod=mw_rss_topstories",
-          "publishedAt": "Sat, 19 Sep 2026 18:40:00 GMT"
-        },
-        {
-          "title": "如果沒有父母的幫助，許多年輕投資者就無法進行投資",
-          "summary": "父母在住房和食品雜貨等方面提供幫助，有時甚至直接為孩子投資，讓他們在充滿挑戰的經濟中搶佔先機。",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/many-young-investors-cant-afford-to-invest-without-their-parents-help-dbb05687?mod=mw_rss_topstories",
-          "publishedAt": "Sat, 19 Sep 2026 18:22:00 GMT"
-        },
-        {
-          "title": "為什麼厭惡債務的消費者阻礙了經濟發展 - thetimes.com",
-          "summary": "為什麼厭惡債務的消費者阻礙了經濟發展 thetimes.com",
-          "source": "Google News Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMC1adXo0V2FKQ09sdktvUDFxZDIwWlJYemhoLU5GS3FRRkM0RnU4NmVjTWhBTFJDeFpCU3hJVjRJMDUySlJ1RjdGV2JZNkM0UkhuY1RuREZVSFBZcUxpLWNEMkliNWFEVDEzV0JIdVRDbVRQZVJjWEF0SVBPUzM1Q3Jzc2hWNG9KZFE4R0Z4dXl4eUx2emk0Z29tMDNQdDVnTVBHdTBPdjhvZw?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 21:00:00 GMT"
-        },
-        {
-          "title": "法國財政部預計2026年債務將創歷史新高，達到GDP的近120% 路透社 - Investing.com",
-          "summary": "法國財政部預計 2026 年債務將創歷史新高，達到 GDP 的近 120% 路透社 Investing.com",
-          "source": "Google News Finance",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONkUzcS1Xc0pPU1FUcTlldkpTcFlIcktUbnJzemRlTTE5LWtNdXRYMVRQNjhQSjQxNGszYzM1cm1Id3B0TTBZelBmaUxBN0VRVVUxNlZ0VHZNWGN1RmtnOU1KSVBZeGFTa2RrY0pmbDFBdHRqSUdGelVacGFJazFfVDRDbEhCQTMyNjBZa0VYemNWdm5wNGhVSDFPVUJhTVJtYUdjd00xM0VNZzd3T1laUGNCNVBkTzB2M29nRm9UdXVCdFRPYVM0ZTd3?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 18:53:44 GMT"
-        },
-        {
-          "title": "「黑手黨」制度讓伊朗人買不起汽車 - Finance.yahoo.com",
-          "summary": "「黑手黨」系統讓伊朗人買不起汽車finance.yahoo.com",
-          "source": "Google News Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQzBUeUY1d3ZmVVlzNFo0NFJrMmxrYWlQZkZySTkwa0Rob3VYS1V6ckZUSHFoWnJGd2tXVmZaU3JxeUM4U2tjdjB5Z1hyRjhUeTNBYnpUWjFSc3ZXN2ZDZldEX0FwYm9oUzFoWldWOW1ucVJLczFvWGNqb0VSY09odkhvaFlTMlJtb0wxWmh0Ry1vN3hoMnk4Rw?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 18:17:52 GMT"
-        },
-        {
-          "title": "穆戈薩：公共財政體系的穩定性和可持續性不是政黨形象和競選活動的問題 - vijesti.me",
-          "summary": "Mugoša：公共財政體系的穩定性和可持續性不是政黨形象和競選活動的問題 vijesti.me",
-          "source": "Google News Finance",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVElRXzEtOHdMZ2xWRHFlSjVzN3Z1VXlNNnZTTG00V3NRQWdPX3lKQWNJVFNEYzFRR2lvU3hYQjEzb0NLT1pSRVU4SVB0UjRSbDZfM2lyYXd4WFhrSENPUmpkQlp3NUhNZXd0YTBhLTh4MFhUR3ZySXNVemxOa1ExeVJ0SzMwY1VaNmJ6aDlxR0Rya2d0aTlnN0dlV1lqa0hfQ0ZSYXE5NmoxTWp0M1hNN1dtVmN2T0M4MnlNTllpRUNfWk9sa2NwQmd3MTBGNUtGTFQzNWtZcHkySGR1RDZjcWhYOHpNem1uSEFnUl9pUkdxeEZvT3JkN9IB5wFBVV95cUxPRHg0U3hjTUFkamlTU0VMbjVOMTBNazc2RVZWUldzcDJyMXd2blA4dkNQZF9uV0NfX0xUdlkycmtRNVRJOE0yT2FpbDRxY3RCZ2E4alN5bDhlaXRyU29JVy1OLVhadWw1NWJaLUNjTWNGenlxcmtUbDNsWXFkR0hFdWtBUkgwYlRBZ0wxZkpvWFY5dVlteWlfMVpkNGFVeW1BeUM2c0ZzRWhJb0ExbERWODBVdHBQWjAyc21zanZYYWpITjBHa3ZSMmpwQ2Z3SmY1aHUyaElQY21kdGMtWGRWR0RPZTVTbDg?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 18:22:26 GMT"
-        }
-      ]
-    },
-    "ai": {
-      "categoryName": "AI 相關新聞",
-      "articles": [
-        {
-          "title": "TWNIC籲企業將網域納入資安治理，臺灣DNSSEC部署率僅2.47%",
-          "summary": "隨著釣魚、假冒網站與網域挾持等威脅增加，台灣網路資訊中心（TWNIC）近日呼籲企業重新檢視網域與網站的基礎安全，並鼓勵企業利用TWNIC提供的網站健檢服務check.twnic.tw，進一步掌握自身網站與網域的防護狀況，特別是DNSSEC、RPKI及域名安全鎖（Registry Lock）等數位信任機制的部署情形。\nTWNIC指出，企業過去談資安，多聚焦於防火牆、系統弱點與帳號安全，但隨著官方網站",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179047",
-          "publishedAt": "2026-09-18  11:09:07"
-        },
-        {
-          "title": "CISA發布首份網路誘餌實務指南，協助關鍵基礎設施及早偵測已入侵攻擊者",
-          "summary": "利用假帳號、假憑證、假檔案或蜜罐系統誘使攻擊者留下蹤跡，屬於欺敵技術（Deception Technology）類型的資安應用，這類做法早在幾年前就已出現，至今仍持續被採用。近日美國網路安全暨基礎設施安全局（CISA）進一步發布「使用網路誘餌（Cyber Decoys）強化偵測與應變能力」指南，期望協助關鍵基礎設施（CI）透過部署誘餌資產，更早發現、觀察並阻礙已進入環境中的惡意活動。",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179046",
-          "publishedAt": "2026-09-18  06:09:14"
-        },
-        {
-          "title": "【資安週報】0914~0918，產品資安應變能力強化成焦點，AI安全爭議持續升溫",
-          "summary": "回顧2026年9月第三週的資安動態，產品資安合規成為重要焦點。隨著歐盟網路韌性法（CRA）的通報義務正式上路，歐盟網路安全局（ENISA）宣布CRA單一通報平臺上線，產品漏洞與重大資安事件的通報，已從產業最佳實務進一步成為法規明確要求；在臺灣，資安院則從國內產業發展角度出發，呼籲企業提升產品資安事件應變小組（PSIRT）的發展成熟度，並指出資訊服務業也應及早建立相關機制。",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179033",
-          "publishedAt": "2026-09-18  05:09:10"
-        },
-        {
-          "title": "【資安日報】9月18日，商周集團宣布主站基礎服務恢復運作",
-          "summary": "資安新聞焦點\n● 商周集團主站基礎服務恢復運作\n● Hugging Face事件兩個月前已發生OpenAI代理未經授權活動\n● BIND 9修補14個弱點，其中7個為高風險層級",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179059",
-          "publishedAt": "2026-09-18  03:09:34"
-        },
-        {
-          "title": "Lucid攜手Bolt在歐洲部署2.5萬輛Level 4自駕計程車",
-          "summary": "美國電動車業者Lucid周四（9/17）宣布與歐洲叫車平臺Bolt建立策略合作，雙方將共同開發Level 4自動駕駛車輛及叫車服務。Bolt計畫在歐洲多個城市及國家部署至少2.5萬輛Lucid自駕計程車，並採用Nvidia Hyperion自動駕駛平臺。",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179058",
-          "publishedAt": "2026-09-18  03:09:50"
-        },
-        {
-          "title": "商周集團主站基礎服務恢復運作，旗下網站、互動功能、個人化服務將逐步開放",
-          "summary": "上週商周集團公告旗下網站遭惡意攻擊，導致線上服務中斷，預計完整修復需一定時間。事隔一週，該集團宣布部分服務正式重新上線.。",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179056",
-          "publishedAt": "2026-09-18  02:09:33"
-        },
-        {
-          "title": "從911到貝爾斯登　Shopline全球資安長李彥民：CISO要做的，是替企業算清楚風險",
-          "summary": "2001年911恐攻後，紐約曼哈頓道路封鎖，許多工程師無法進入公司。當時住在島上的李彥民，徒步走了三十幾條街到公司，連續三天靠雙腳往返，協助系統恢復運作。那次經驗讓他發現，厚厚一本BCP手冊裡，還少了一項備援：「工程師的兩條腿」。\n幾年後，另一場事件又讓他看到風險的另一面。2008年3月17日，他走進貝爾斯登（Bear Stearns）辦公室，看著這家擁有85年歷史的投資銀行，在一個週末後被摩根大",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/people/179055",
-          "publishedAt": "2026-09-18  02:09:30"
-        },
-        {
-          "title": "OpenAI推出法律業版GPT-6 Astra，可搜尋逾2.3億網址法律資料",
-          "summary": "OpenAI周四（9/17）推出法律專用AI Astra for Law，將最新旗艦模型GPT-6 Astra結合法律搜尋索引，以及針對法律分析與寫作設計的專用指令，讓律師事務所與法律科技業者用於法律研究、案件分析、合約審查及法律文件撰寫等工作。\nAstra for Law內建的法律搜尋索引涵蓋超過2.3億個網址，可搜尋美國判例、成文法、行政法規、法院規則及行政機關決定等資料，並每日持續加入新來源",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179053",
-          "publishedAt": "2026-09-18  01:09:51"
-        }
-      ]
-    },
-    "china": {
-      "categoryName": "大中華新聞",
-      "articles": [
-        {
-          "title": "京台科技論壇在京開幕 兩岸20多間企業簽約 「祖國大陸是台胞台企創業發展最佳選擇」 - 大公文匯網",
-          "summary": "京台科技論壇在京開幕 兩岸20多間企業簽約 「祖國大陸是台胞台企創業發展最佳選擇」  大公文匯網",
-          "source": "Google News 台灣兩岸",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TZWF3Vm85Ulc2dVR4am5HREZnM3haa2tiNmNzUEdfNGFYSFE2N0FPeW80NlpSUVFKLXZ0Skx3WjJJcTYwWmRiVXI0VnBBbmZYRmExU1FEV1hzX29Eb3RBWFFjdVF4UEw4YzJOTHoyTmNIRThx?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 20:10:15 GMT"
-        },
-        {
-          "title": "京台科技論壇 談產業創新 - 經濟日報",
-          "summary": "京台科技論壇 談產業創新  經濟日報",
-          "source": "Google News 台灣兩岸",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91SWI3QnVDcUN4Q09aQ1U5MWh1eWRSWUFaelNQX2t5N2tJWlNfaXRHLUctbXFMM2xvM0dzSDZVUjdOZWJ4SWw1cWJPTGt4Wm8zOU5jdmpCWUZsd9IBX0FVX3lxTE1pMm1MajBaejNNS1lqYVc2bllKZ3JvaTMwZl9qQTl3aUlHQmo2Rm9WcHFrRUV3UHVQTDRCd0VRYWRjOWRqMHpBc3ZBUzlvTzN3UlpJMDdmblZPTkZVNnVz?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 16:44:07 GMT"
-        },
-        {
-          "title": "美國無力保台了？蘇起示警2028成「習近平關口」：綠執政恐更緊張 - NOWnews今日新聞",
-          "summary": "美國無力保台了？蘇起示警2028成「習近平關口」：綠執政恐更緊張  NOWnews今日新聞",
-          "source": "Google News 台灣兩岸",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MU0ZCV3ZNNWpWQURVRTl6emNhOE5rUlVIRVI4V2ZfOEtNdGY3RUhpckpDZUtZQ3NndWpFSGlrUVNfVWRLc013bGtEVkHSAVJBVV95cUxQelQyTHllNVhEcGZUMGlLNy1MbjdDSEVhc1pkZzN1WndwajFCSW5MbTBKSGZBODdseDZBem5fX0ozeTU2eE95QklHQXU5SFNYNk9B?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 13:46:31 GMT"
-        },
-        {
-          "title": "京台論壇北京開幕 探索兩岸科技合作 - udn.com",
-          "summary": "京台論壇北京開幕 探索兩岸科技合作  udn.com",
-          "source": "Google News 台灣兩岸",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BM0dJclJpWHFIZzF0dUllV29tSzZqc3psd19odVB5TG8yZlBRd1ZNUVpycVRUa0dnYW8zNU9EMFVTNTZMMHNpNGFpREpIZ0hL0gFWQVVfeXFMTVQ1NUxHME45OTdOOUJCOVpxQXFuRHZncDl2NXo4Q0FrSUtCU0psaUJJcEdQYXFibzZVZFdYalpyNGhIR0wwV1hVMUtpemRoTy15RTdKdUE?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 16:00:00 GMT"
-        },
-        {
-          "title": "蔡金樹被囚8年上月返台 陸委會：赴中失聯、遭盤查再增5人 - 自由時報",
-          "summary": "蔡金樹被囚8年上月返台 陸委會：赴中失聯、遭盤查再增5人  自由時報",
-          "source": "Google News 台灣兩岸",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUEVFcDNfVmdObmUxZHFmbTBPT3RTdVFZMUtTUVVHeXhjVnNFR3R2VmRmYXdUbXlRd1VZNExpM1JpNlhWYmpGTTdoNDdHSmZsVC1USktxNWpNd1RDLXctN2N1Y0x1RlFaRmfSAW9BVV95cUxPX3FtZ2JLandGTXdJaUpEQWJ3T01fN1o3Si1HWTRVbk9MMy1ITnpjdVVvWlY5Y2plRVdMc29MTVJGUHljRXZ4RHItel80dU53a09YSEc0ci1WSEJSSzFhUW1IMDVuTzloV2RTWnAxbEk?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 14:43:22 GMT"
-        },
-        {
-          "title": "氣色差太多！兩岸老姊妹相隔10年重逢...中網「一眼認出台灣人」慘遭刪文 - Yahoo新聞",
-          "summary": "氣色差太多！兩岸老姊妹相隔10年重逢...中網「一眼認出台灣人」慘遭刪文  Yahoo新聞",
-          "source": "Google News 台灣兩岸",
-          "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPM0JRYjVtQVRtRTBGY2trWlQyZEtPU2VIVlNYV0FiSXhma3lWUEQ5ZlNnazZLeEU0LWpEUy1PSHNDVmM5TE1hN0hKRzgyQVVXZXl6QzVlbHpuNVJ1XzhqWFN2NWR6WFJxZDdld1VlNFdOWjEtQzdjOXdhcjEwVlI5cG1YNV9oOF96dnBvUWZXTTlaMldkcENMVFg1MzRVNThuaUFzT0dIU1dZN3ViX01aWU1GS2pfTVEzZm03N0l0Sy1JSjRuMkFrWTBzdUNVYWZUQnpDaDN5SktnSElQS2lPbzZ1cnpmUVk4MEp0R2pHSnVybElOYXlkQy1NWGVpcTh1LVhjd0FIS1JNdnR5NzZabXQ5VktQSnp5WS05UWJnTkN2aUhXQTRqUHlabWpsTFBVMERvUnhiQzBHV1ZxZVVOeG1UNHVSMnc4bV9EMzhsYVUyN2tDWkpWWGtQSF9SNGJ5V1lPNldYOFdEb2hqSlkxdzVoaDdiUGVQaThKbnQ1OU56cTJweF93cEFXNUFMVVFZb05ZZEMtWmdNdGNJeVVR?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 02:38:03 GMT"
-        },
-        {
-          "title": "Anduril創辦人拉奇：面對兩岸國防支出差距 台灣必須「作弊」出奇制勝 - 自由時報",
-          "summary": "Anduril創辦人拉奇：面對兩岸國防支出差距 台灣必須「作弊」出奇制勝  自由時報",
-          "source": "Google News 台灣兩岸",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsSmJjRUhFSW1DWXRzR1Njdl9hLWNQdmIyRUd4bjlCRlQySFZxNnhsa2l6eGQ0T1NLMmFTVzNvZG0xNW1FcTgzMFhld1VieTd5a0lfOXFSb1RVNE93NzJ3TDYzdzBRQTdvYWfSAW9BVV95cUxOUENPZU0tSUlGbWoxZHFDaUhNVjVuaWFONmR6cENXalhfQ0U0dWVBRzVNSXN1c3NtYXVPcVpkaGtXeTM3SFl6SW9VamJGNUtkLVdhb0djeThLd3lEcnBTcF9LUmpwaURPQ0NEWU1OQTQ?oc=5",
-          "publishedAt": "Sat, 19 Sep 2026 03:38:00 GMT"
-        },
-        {
-          "title": "【觀點】如果答案都寫好了，兩岸還要談什麼？／魯云湘 - 生活新聞 - PChome Online 新聞 - PChome Online 新聞",
-          "summary": "【觀點】如果答案都寫好了，兩岸還要談什麼？／魯云湘 - 生活新聞 - PChome Online 新聞  PChome Online 新聞\n海納百川》統一需要兩岸人民共同作答（正當石）  中時新聞網\n若不接受北京「一國兩制台灣方案」，民進黨能否提出自己的「兩岸和平統合方案」？  TNL The News Lens 關鍵評論網",
-          "source": "Google News 台灣兩岸",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQi1Hb3E5NFc4RGhlZzlyM0xaZS10UEw1MEMtcVloaU1pbllOUnNWZWxCcU5XbUpLSU1MeWNaVTVqaGJYTjkyeWJKNUdNYk45YnN1VHo1b1o1OVg3QnhzdFozVVdmWTJhbTZkLVM0LWhKbEFpRGh6N1gtb3BLUlZ3MGdNOWVYNDV4TkRicHo1SndtOFk?oc=5",
-          "publishedAt": "Fri, 18 Sep 2026 07:49:41 GMT"
-        }
-      ]
-    }
-  },
   "2026-09-21": {
     "hk": {
       "categoryName": "本地新聞（香港）",
@@ -27340,6 +27033,313 @@
           "source": "Google News 台灣兩岸",
           "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQRDJJWEpQN3o5b2xBYXJqM2hxb1NKcHJSTW9ndHhnT0hVTjZnc3hSMENUUWYwN2w1TUZHYlpvcld6U3djMlFQZmltcUVyYjgtdzBzNVF0RnZrZjNObWZWT29EOE1saE1UWUhfaUFYYk1YSmVJdDhvSE1lRzFubURDeV9JcFNXdEhGNlloUjJUV3p1Y1BhS243ZDViT3Zwb0I3dG1BRUZPWHA5RmtpZXNvSGxkT1VveXo4NWxfQVpEUXJualBUX1hobzNnTmtTQnphSVhYLTBqeUI1cVRQVFY1bU1mTkVWX2I5cUpiSjVzdE5kY3h6WEpFLXg1U3hWcUowRGxEMlBQS2YwZTJxZ2kxanNnOFk5QWdrbFdocXg3Z09fa3ZEa21mcWN6ZkJYQ1otcm84Uk5JZXJHdzcyd19RelB2QmIyMjVsYnZXVG9iQnRHenpibWZEcGt1X2tBeEhzTVEwWlZKeGVOZ3NGbjlEeThxSFI?oc=5",
           "publishedAt": "Thu, 17 Dec 2026 07:35:31 GMT"
+        }
+      ]
+    }
+  },
+  "2026-12-19": {
+    "hk": {
+      "categoryName": "本地新聞（香港）",
+      "articles": [
+        {
+          "title": "現貨黃金報3647.44 - etnet 經濟通",
+          "summary": "現貨黃金報3647.44  etnet 經濟通",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVFuWFlZdzVQdEl0WGs3TTlCTjFNU3pOYXYwNDgwN211ZEFXdUVGTnJYOFFjb2FYV3BLLWs4d1FpWFViQnhBOTF1Z2d4Y3dsRy15OC1QaVJFcFlxR21USVlwUnViTW9CcEFYaUtFSXdHSFJiYktOZ01WVFotdHRFN3Ruc28zRzN1OUJ0b1BjNmZxWVJEdXBuMjBFYVF4b2c?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 22:44:58 GMT"
+        },
+        {
+          "title": "香港政府新聞網- 洪水橋西線綠色運輸系統招標 - 香港政府新聞網",
+          "summary": "香港政府新聞網- 洪水橋西線綠色運輸系統招標  香港政府新聞網",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KZFduOW9JaXVfdnQxZnhLX3JHU3g1OTBMc1dJSmNwOWVpdWF0UXRxQS1fSVhoU3lDU1drTXpWSURYZHlJeVB0RUpjbHpZYklOZFQ3Q21ZX3BEeHRzekpfZUkxeTVuSjJ0OXJ0em1xRnkwZHEyc2hiTQ?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 22:06:16 GMT"
+        },
+        {
+          "title": "特區政府強烈譴責美方報告污衊抹黑 美國去年對記者施加暴力逾180宗 片面引用數據抹煞港保障市民行使權利的工作 - 香港文匯報",
+          "summary": "特區政府強烈譴責美方報告污衊抹黑 美國去年對記者施加暴力逾180宗 片面引用數據抹煞港保障市民行使權利的工作  香港文匯報",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvWmhVZFY0ekRqci1FcTBEdlpxN29FMkd6SGFPZW85YmVCQmxQbmpCcmhTZFRRVlZMbGt6MUE2UkFtY1VvUy1feDJlcmtMekw2Nk5FNzlXdFlPLWk1bURuMGxxOU9kTmMydTVrMnllRVJ4V0s3Y21r?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 20:51:20 GMT"
+        },
+        {
+          "title": "林定國：港與聯合國貿法委深化合作- 香港 - 香港文匯報",
+          "summary": "林定國：港與聯合國貿法委深化合作- 香港  香港文匯報",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44emFOeEpCRUs3SFdKQ3FzNVRqYWg4THJXOHAxd0FrN3Njb29FdF9yc2Iza0FhRUtOLV8wWjBxaGUyR0tXV0tQZ00wMUhoMFB5d0xaTVRoem1HcHc5Rm9wcUlJZEs3WUp5c2h2VzBPelZUaXUwdkRR?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 20:54:54 GMT"
+        },
+        {
+          "title": "粵港推建造業創新發展 增灣區競爭力 前海工地首獲頒港4S標籤 兩地安全管理標準對接邁新台階 - 香港文匯報",
+          "summary": "粵港推建造業創新發展 增灣區競爭力 前海工地首獲頒港4S標籤 兩地安全管理標準對接邁新台階  香港文匯報",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Zdk1jYTFDVFFqUWJjVjBLMHpJRmYtYU1yOVlOYnJuR0g1MG5oc3NZWUd2N3NmTkpRV1lJM3ZDcFFHQkxSS0cyVG1HSW50c1h1eTRwMUhlSUFQemxlRWw4V28wZjJFWFF1Vi1XOUJFSXl2bDdQUmdr?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 20:55:24 GMT"
+        },
+        {
+          "title": "特區政府強烈譴責美國所謂「報告」失實詆毀香港人權一直受到堅實憲制保障- 港聞 - 大公文匯網",
+          "summary": "特區政府強烈譴責美國所謂「報告」失實詆毀香港人權一直受到堅實憲制保障- 港聞  大公文匯網",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjRUNKVVVGRW9tNjd6WEw4Qmc5V2NSZ1NGZDdhUlBWa1FqV0c5bFRPZThoNTZyWEdoQWpyMk90V1ZCS0JRcWNjVHNoTEt6NUxWc3NiVDdJcVRQMlFxeDZaQm1uX2VmSWZHd2o2Ymx3YnBHQTdk?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 20:29:56 GMT"
+        },
+        {
+          "title": "張杰香港演唱會周日啟德主場館舉行 運輸署微博籲離場勿坐白牌車 - 香港01",
+          "summary": "張杰香港演唱會周日啟德主場館舉行 運輸署微博籲離場勿坐白牌車  香港01",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQZ0R2OHhpdzB0VzBya0dHYWdJQW1JTXFEdGNDa2RxQzVvRXc4a2h6cEhKaWVzTHQ3QktiUk8tTC1lQzZDUkJ1RVZRSWI2aFRTOEpfZG1TWnNjeFMyQ2hRWm92LWcxcm1sSUFvcGl1T1dWeDZvQ0dxUlplUHNrekdVSXhXakZXZ1J5SGp4RVpsQjBXTU9CcGo1OWlKNUY2MVRKQ0xpYVU3QTdCNDBfMXJtZzhlMmxQc0dqN19XdGpucU9oLXEyUHdIbEtJVDd2TEZlTlo0WVl6V0pQNE54Mm45V2EtekwwUjNDNGQxT0YtWnlCNTQ0Qk91U0ZEZGtoUjhJbGhPcV85UDc2LUI2V2VvQ2laSjdqRkd6cmtsM0RaMDZpYU4zX0JTTVY1QVNtZDV4TmtCUnpjSXJ1SGcyMG1vNS0xTVI2QVpTSkpleWRsT1U2UzYxODBaZjdPTWJ5NTB1YldnNXZncjczMjNJR1g2a29yQjFaVThuRmN2RkdGNnl5Q1VOeU1OUExsX1ZsRUxpLUdrcEk5ZW5tZFdCVnNGZzdvcHg2dDA5c1ZYVTYwZ1ZjSUNLY3RkVGdXLTF4eHRsU0xCUlVDbjNoM2RoSVM0amxzRQ?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 16:18:59 GMT"
+        },
+        {
+          "title": "新聞 - 新聞及刊物 - 馬會知多少 - 香港賽馬會",
+          "summary": "新聞 - 新聞及刊物 - 馬會知多少  香港賽馬會",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcmNYODEtQlc0ck14R1p2bF9wVUNveTJYNEhkT29oaVpEcFN5cjBvR05JWHl6b0Vlc2Y3cmU3bTBTTk9iQkhrUkQxajkxWFhtZzNQOTV3ZE5pTmJqc19RSU5NOTNXR1JmemRlQW41blZLcnRrVFRCMXg4eHZqXzJGQnRvRHBIWmpUR0J5R1dRbUp3Ym9jOHBjRTVyeXE?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 11:36:43 GMT"
+        }
+      ]
+    },
+    "world": {
+      "categoryName": "國際新聞",
+      "articles": [
+        {
+          "title": "路易吉·曼焦內 (Luigi Mangione) 因殺害醫療保健公司執行長而被判處超過 35 年的監禁",
+          "summary": "在此判決之前，法庭上經歷了一天充滿情緒的審理。布萊恩·湯普森 (Brian Thompson) 的家人詳細描述了他們的悲痛，而曼吉歐內 (Mangione) 則就這起蓄意殺人事件表達了詳細的歉意。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Fri, 18 Dec 2026 22:41:40 GMT"
+        },
+        {
+          "title": "俄羅斯表示，烏克蘭攻擊了通往克里米亞的俄羅斯大橋。",
+          "summary": "俄羅斯交通部表示，火車服務已暫時停駛，但損害程度尚不清楚。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Fri, 18 Dec 2026 21:45:15 GMT"
+        },
+        {
+          "title": "在紐約市的紀念活動中，人們緬懷在地鐵襲擊事件中遇害的華裔廚師梁介凱。",
+          "summary": "他的表哥對群眾說：「我們之所以站在這裡，不是因為仇恨，而是因為愛。」群眾中包括移民和從未見過「傑基」的人。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Fri, 18 Dec 2026 19:55:02 GMT"
+        },
+        {
+          "title": "蕾哈娜 (Rihanna) 表示，在自家遭槍擊時，「靈魂彷彿從身體中分離出來」。",
+          "summary": "在近期公開的法庭證詞中，這位歌手描述了子彈飛過她在比佛利山的住宅時，她是如何倒地並匍匐前進的。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Fri, 18 Dec 2026 20:23:54 GMT"
+        },
+        {
+          "title": "智利消防員和林業工作人員因引發致命大火而被判處長期徒刑",
+          "summary": "七名被告因在 2024 年縱火導致 138 人死亡，分別被判處 20 至 38 年有期徒刑。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Fri, 18 Dec 2026 21:18:24 GMT"
+        },
+        {
+          "title": "聯合國維和部隊將在明年逐步撤出黎巴嫩",
+          "summary": "聯合國安全理事會表決通過一項決議，允許黎巴嫩境內的維和任務在該部隊的任務期限結束後繼續執行部分活動。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Fri, 18 Dec 2026 19:57:35 GMT"
+        },
+        {
+          "title": "一名黑人男子曾被警方攔下近十次，如今在加拿大法院贏得具有指標意義的官司",
+          "summary": "加拿大最高法院駁回魁北克省公路安全法中允許隨機攔檢的部分條文，認為該條文為種族貌相行為敞開大門。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Fri, 18 Dec 2026 19:09:26 GMT"
+        },
+        {
+          "title": "我們這位活躍人士朋友又被判了 10 年徒刑，現在他擔心我們會忘記他。",
+          "summary": "這位香港社運人士寫給朋友的信，已成為他世界停擺時，仍能與這座城市保持連結的方式。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Fri, 18 Dec 2026 23:01:59 GMT"
+        }
+      ]
+    },
+    "finance": {
+      "categoryName": "財經新聞",
+      "articles": [
+        {
+          "title": "台股市值週跌幅逾10％ 這族群逆勢漲3.5％成唯一亮點 - Yahoo股市",
+          "summary": "台股市值週跌幅逾10％ 這族群逆勢漲3.5％成唯一亮點  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxORFFiUzZNT19nUlFiZHZQaThJaFFQN2xkSF9iR0gyRlN5Q2NXeFZnTHFnMWRFWUE0R2dlQmt0N2JTb0tlV3JLdXhxUjdTSXZscFB1eGpyUUVMVXBrMVN6WUNwS0ZxRVUtd3hTUTlUeDZvTDRpVFp4M2NnQ2hHZEZnNHJrdDFDaWppV1gtd2tKdVFEZnNoMHlPYzZNd1EwRFpxTUtzeTNPaUVWQWdCbWRzbTNFVzJHdU5PcnVsQ1FoaXRKbWxwUlZFWkRFSUtVMkdRcVB4VVJ3a1VtUTE1Y3paUVlBajhCcFcxV00tSHA2VF96c2lWR3BrbUNVWmlLYXVLNFljYVJidE1GdUJmenhLQ0dUZTdNQjRJM3p4blRmazByZFBvWDZTanJNcUJ3RHo4RzRjNUJWRk1NMEg5WFE?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 17:30:00 GMT"
+        },
+        {
+          "title": "個股概覽 | 個股 - 股市 - CMoney",
+          "summary": "個股概覽 | 個股 - 股市  CMoney",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 12:42:57 GMT"
+        },
+        {
+          "title": "科技股暴力反彈！台股連3紅衝上39409點 野村：股市迎F3時代 - Yahoo股市",
+          "summary": "科技股暴力反彈！台股連3紅衝上39409點 野村：股市迎F3時代  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNa2w2OFJRUnBGU3N5OGdLUVVuZ3VlUWpicjMtWEtZZWY0dzFkSDJieFNLbUtnY2xDY1luNllNQV9oZExlbEd2aDR5R1ltdHNBSUlXTGR5RXZDRXFRM3NraW55cjFhd1BId2xZdXUzVVZMSUd3OHZFNEQzU0NiVm85bU4td1VRaTJRQ1ZmMjJweTJSbUktYVp6bmlGa3JjYmJTY3BIN0hyZlZPTGN6YUY3eUpkenNuWnNCeEoyMVJhNUoyM2hpVXFaLVFWQXhVZXptTDhHZ0tDbjRuZUJ5SmFLMHdRQ0dZb1VLMzdTUlF3STRHeFhSblczdjdkNkJ3QXRhRFU0VEY3VlRqWnluT1d4VjcyWFpKbzVVc2FEQkZZc1ZFN2h4aHhVM1JGS2lLeGZFOTlGYXNXYTM0aDFRVHlIN0ExWUVSZ2xfNjJJS2hWN0VJV2RZWmU2Ym03ekF2TTZJX3J0Z2t3?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 12:55:48 GMT"
+        },
+        {
+          "title": "美股開盤費城半導體下跌149點 台積電ADR下跌7.05美元 - 壹蘋新聞網",
+          "summary": "美股開盤費城半導體下跌149點 台積電ADR下跌7.05美元  壹蘋新聞網",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMWhJRmM1a3N0VnVuSWx5Sk5ZM3FpbWx2ZW1tclVtMGZNYUdaVW5ZQl9zX1VxYXA5NHFhdU81Q0lyYVdVWDl0OEFKTHFCMjU2YWxSVklPdmxPbHFXa3liRG9FUHJmcUp2R09PdTdOSUZGYWNHQmlvWF9fV2ZTRVZrWmpR?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 15:07:00 GMT"
+        },
+        {
+          "title": "AI浪潮席捲2026金融科技展！國泰「金融生活便利店」開張 - 壹蘋新聞網",
+          "summary": "AI浪潮席捲2026金融科技展！國泰「金融生活便利店」開張  壹蘋新聞網",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcUpYRHFBSDZ6MjFCOGpnX1RYX2txeTFCZUhYd2x2V0dHYlVvT0pfaWRzd2ZYZnBRNVJ0aWxzdjJLYXR5c0Y0aXZqd1ZVd1A0Qy1wR2N0TlZNYmFhVEpnQnUyT29TZnEtMG9fQV9hU3d6MExjVkMzdkFMZ3hlSjlwalhB?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 15:01:00 GMT"
+        },
+        {
+          "title": "價值股拚寫26年最大勝仗！AI時代哪些股票算便宜？標普要改算法了 - Yahoo股市",
+          "summary": "價值股拚寫26年最大勝仗！AI時代哪些股票算便宜？標普要改算法了  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcXBnZjlEOFdncHRmM1h5Vkp4T0VGanpMc2JoN05BV1Nrc3ZIT3BrVFlZaFhxT25ldUdaVXBhdlJUOWRLRnV3cGVvOTZ1QmMzVGJYU21qS0dJX3ZLWm1pZG41NGs1RjMwZWNKWFB0N3F3N1luSzNCTVFhSDNBeGVSb0IzX2F6emR5WW9mVEFSTUxfYmNiVWVTR2VvM3puVE1uMUk1Y1ppN1k0UVNpNjRadmZCcnZwYjl2c1g1RnlVbldha3hZMlEyM24yTDhEamdJZ0VSb3o0MzdaWGtfVGpJV2JySl9kc2Zfc0ktU0xwTWJnaEFWUV9NUllqRk1jNnJzeGtpMUdLRUx5Tnp2cHNSWHhHSWIzWjNjV0MwUUxQZTU2dEp6WFd6STJkd25FVDJtRm41Vk5mekRGQW1QalB0NEN3dVN0VVBvTURHZkdjY0Jqemh6amVZYWdqbFRQYndqR25zOG4wZVdaeVJLQm8zb080MWZSTUpaUThlVTF5N0xSU3VWV0pLRDBzLUQ0dm8yck5IYzFrQzZRMlk?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 17:00:03 GMT"
+        },
+        {
+          "title": "貝爾威勒今掛牌上市 四大CSP資本支出續增看好後市 - 壹蘋新聞網",
+          "summary": "貝爾威勒今掛牌上市 四大CSP資本支出續增看好後市  壹蘋新聞網",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRVFidm4xZXo2TUtBYW1RQjc3ZFNnT2JCeWV0dHFuSjlrM1doS3ZaVTV6WHVnYjBRMVM1YzNMejllZUoxTnhiLVVDNnVoOUVqRGdULWlHSHNra29SR0VWcE1IWU8wVUpva2NlOUhxQmNpMzFmRGhqaFBNd2JXdVBmM2xR?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 11:46:00 GMT"
+        },
+        {
+          "title": "大大寬頻今掛牌上市 加速推進跨區骨幹建設串聯 - 壹蘋新聞網",
+          "summary": "大大寬頻今掛牌上市 加速推進跨區骨幹建設串聯  壹蘋新聞網",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDNlVkJUc1RkeDQ4VWtPVEZrNFpEY1cwVTJycnBkOXRyMmVtdEVyTEVkRmhxYjE2MDY0U0hiaTBEWXlsVGQ0anZnSlV6UGZuNnAwTmdlb0tCZ21HUGNVLUpjSDhKWmZ3ZEE3M1owajVFWlhFeFY1VGstV04zTmRDbldn?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 12:11:00 GMT"
+        }
+      ]
+    },
+    "ai": {
+      "categoryName": "AI 相關新聞",
+      "articles": [
+        {
+          "title": "名錶品牌OMEGA線上商店漏洞被濫用，外洩2017至2021年下單客戶個資",
+          "summary": "瑞士鐘錶大廠OMEGA本週稍早公布線上商店的漏洞遭到第三方未授權濫用，導致2017年到2021年在線上下單的消費者個資外流。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181469",
+          "publishedAt": "2026-12-18  12:12:54"
+        },
+        {
+          "title": "美國CISA警告22個漏洞遭積極利用，涵蓋思科、Fortinet、Veeam、SAP等廠商的產品",
+          "summary": "美國網路安全與基礎設施安全局（CISA）於12月16日宣布，將22個遭駭客利用的漏洞新增至已知遭利用漏洞名單（KEV），影響範圍涵蓋網路設備、伺服器、企業應用程式、資料庫及作業系統，包括思科、Fortinet、Veeam、SAP、F5、微軟及蘋果等廠商產品。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181468",
+          "publishedAt": "2026-12-18  12:12:22"
+        },
+        {
+          "title": "MITRE公布2026年CWE Top 25最危險軟體弱點，首度將漏洞利用指標KEV與EPSS納入排名計算",
+          "summary": "美國非營利組織MITRE於12月16日公布2026年最危險軟體弱點前25名（CWE Top 25），今年除了分析的漏洞資料規模較去年增加一倍以上，從3萬9,080筆CVE紀錄增至8萬1,550筆，更值得關注的是，此次首度將漏洞實際遭利用的情況及遭利用的可能性納入評分，使得多項軟體弱點的排名出現顯著變化。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181487",
+          "publishedAt": "2026-12-18  10:12:03"
+        },
+        {
+          "title": "TeamT5解析2026亞太資安威脅，AI加快攻擊，IT與電信供應鏈成跳板",
+          "summary": "一家企業的系統沒有直接對外開放，負責維護它的廠商卻可能掌握進入系統的權限。一旦維護廠商受害，原本用來排除故障、更新軟體的管道，就可能被用來接觸客戶的系統。TeamT5杜浦數位安全技術長兼首席分析師李庭閣日前在臺北舉行的2026威脅分析師高峰會（Threat Analyst Summit，TAS）發表亞太威脅情勢分析時，指出IT服務商和電信業者手中握有客戶帳號、維運權限或網路連線，因此成為值得注意的",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181485",
+          "publishedAt": "2026-12-18  06:12:06"
+        },
+        {
+          "title": "臺灣電子支票明年7月試營運、10月正式上線，加速企業票據作業無紙化",
+          "summary": "台北金融科技展（FinTech Taipei 2026）在今天（12/18）登場，為期2天，由金融業者、新創業者展示國內最新金融科技進展，其中臺灣票據交換所（簡稱票交所）也公布電子支票平臺的推動時程，預計於2027年7月試營運、10月正式上線。未來企業及民眾可透過既有的企業網銀、個人網銀或行動銀行，線上簽發、背書轉讓及管理電子支票，收票人也可透過自動存入及提示機制取得票款，推動企業票據作業無紙化及",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181484",
+          "publishedAt": "2026-12-18  06:12:44"
+        },
+        {
+          "title": "創泓科技攜手奧義維度搶攻低空安全市場，結合國產偵測技術推出DDaaS無人機偵測即服務",
+          "summary": "臺灣資安業者正逐步將防護範圍從網路延伸至低空實體安全領域。今年5月，創泓科技發表自研的C2無人機防禦系統（C2 Defense System），切入低空安全防護市場，該公司後續在這方面的布局又有新進展，12月17日該公司宣布與奧義賽博旗下的奧義維度（VecCraft）宣布建立戰略合作夥伴關係，由創泓科技代理奧義維度無人機反制系列產品，雙方預計自2027年第一季起提供空域安全偵測服務。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181481",
+          "publishedAt": "2026-12-18  06:12:01"
+        },
+        {
+          "title": "AI耗水不能只看資料中心冷卻用水，新衡量方法揭露發電耗水占比高達7成",
+          "summary": "專注於AI環境永續的研究及顧問機構Sustainable AI Group周四（12/17）公布新的AI用水足跡衡量方法，並將用水量納入既有的AI能源及碳排估算工具CLEER，除了資料中心冷卻用水，也將AI運算所需電力在發電過程中的耗水，以及晶片製造過程中的耗水納入計算。該機構以典型AI聊天任務為例，估算發電環節的耗水量占整體耗水量的73%，遠高於資料中心冷卻的23%，其餘4%則來自晶片製造。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181483",
+          "publishedAt": "2026-12-18  06:12:34"
+        },
+        {
+          "title": "密碼管理工具1Password自動填入功能藏漏洞，惡意網頁無須使用者點擊即可推算個資",
+          "summary": "資安業者Terra研究人員Oren Yomtov揭露，密碼管理工具1Password瀏覽器延伸套件的自動填入功能存在漏洞，當密碼庫處於解鎖狀態，惡意網頁無須使用者點擊，即可透過自動填入選單的高度變化，推算使用者姓名、電子郵件地址及信用卡號碼的前後各4碼。1Password已修正姓名及部分卡號外洩問題，但新版延伸套件在預設設定下仍可能洩漏電子郵件地址。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181479",
+          "publishedAt": "2026-12-18  05:12:45"
+        }
+      ]
+    },
+    "china": {
+      "categoryName": "大中華新聞",
+      "articles": [
+        {
+          "title": "重新審視兩岸政策 - Yahoo新聞",
+          "summary": "重新審視兩岸政策  Yahoo新聞",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbFVJc1FXX3RNUjA0MXM2RVVrazN4TWdXa2VCZlVqUzlrR3JUUTdtUVY3Qk5hcVoxU0hhV3dFMUlUalJnUl82Q19pdDZCak1fckczRlFNTWxMcmJkZF9GMEpEWU1WSmczLV9VSVk2R1F1bzNyeVZxZ2dEcDI1X1FqNDRUXzJEazlXdUEtMDRodUllZThZRU80S3FwUWRHZ0RORVBnV3h3d3dHR1Q3MGhnNk1hdw?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 20:10:00 GMT"
+        },
+        {
+          "title": "顧祖華： 認識困難在交流中增進兩岸了解 - 台灣中評網",
+          "summary": "顧祖華： 認識困難在交流中增進兩岸了解  台灣中評網",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FblNjMzdpNHY4WkY2aW03cVpQUDlxeHJmaWl0NGE0Q3RPVE1WM0NBTUJvZG1MTm9uQmNuWTVDVG5rWWdSVmJieTViMndVY0NHUS04dnZLRF92Y05SUWpJamNWTzQ2bG1OLW5McmVNblVDU0ZrY2c3dU80U3ZVUQ?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 17:25:45 GMT"
+        },
+        {
+          "title": "記者編輯部| 【陳朝平專欄】兩岸共用翔安機場讓金門華麗轉身吧！ - 梅花新聞網",
+          "summary": "記者編輯部| 【陳朝平專欄】兩岸共用翔安機場讓金門華麗轉身吧！  梅花新聞網",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SZzFzYlJGa3prRDlrWGxCaDdPaHdlNlBJZ1MwMWxYbXhWbXgyTFdwX0RzMUVkV2R2aFFpTzhmUXZvSThyTXJTVnNXRUZ1Yk1qZjdRT3psaXY?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 23:00:00 GMT"
+        },
+        {
+          "title": "圖解》廈門翔安機場盼連結小三通，台灣旅客搭船轉機出國，金門地位從離島變兩岸門戶？ | 楊騰凱 | 新聞 - 風傳媒",
+          "summary": "圖解》廈門翔安機場盼連結小三通，台灣旅客搭船轉機出國，金門地位從離島變兩岸門戶？ | 楊騰凱 | 新聞  風傳媒",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jYks0OFFTQTUwMzAyY0cwb3AtVG8xT0VqSC1NZzhXclFTVXpuUXZsU2hpemFXMVFsQTJ5X2pfbEJ6NzhzMTVQRC1wcUQyUQ?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 13:51:00 GMT"
+        },
+        {
+          "title": "就翔安機場兩岸簽協議 沈有忠：無須上綱九二共識 - 大紀元",
+          "summary": "就翔安機場兩岸簽協議 沈有忠：無須上綱九二共識  大紀元",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5cFRyLURtbzRfUVdpZTVfc0Nad2w2R3JBRU9oX253RE00YWlMR3dRNThYRXFldjEyd1AwZWhnUmo5OUpndm42c1BmWTBVTHBXRGRLd3YyZWptZVJsUmFQU09n0gFnQVVfeXFMUDg5U00tR1BwYURNT3RrWUdWdm1ncGFmaGRTSEJnbU1sSGhPUzUxMW9XQnp6SlhackFvbl9BczdKOHl4T2xpc2IzN3EyejUyRmlzMzlPSWluT3N6ZHgtQjg5OFlYLUVzYw?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 14:19:00 GMT"
+        },
+        {
+          "title": "鄧岱賢： 金廈飛安協議可成兩岸互動新模式 - 台灣中評網",
+          "summary": "鄧岱賢： 金廈飛安協議可成兩岸互動新模式  台灣中評網",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQV1lKMHBiNG5Kd3VMdEJNaUo2SDQ2Z004QnhPX19rdWdzQ0prWEQxTXNYeEhPNGpjU08yNUlyR3hGNUdiVVBGb2l4a1YyXzFsOVE1c1QxOVQ0dlExOUFKanV4cHJkNnhtMzdUa0FZQm1rbkJac3B0S1J3Q0s?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 16:28:53 GMT"
+        },
+        {
+          "title": "圖解》廈門翔安機場啟用的政治密碼，兩岸沒有九二共識也談成協議，算不算突破？北京、國際看法曝光| 楊騰凱 | 新聞 - 風傳媒",
+          "summary": "圖解》廈門翔安機場啟用的政治密碼，兩岸沒有九二共識也談成協議，算不算突破？北京、國際看法曝光| 楊騰凱 | 新聞  風傳媒",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iNlNwWF9sZmtwMFl1YUxUN0hvSG9jMkRHa01WQjBSdE9lOWNTaGlFLUVKT3V5TU1RZk1YUmpDMnFSRWFDbGg4QVZyYXE5dw?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 13:50:00 GMT"
+        },
+        {
+          "title": "赴港上市台資企業：跟著海外客戶需求走| 兩岸 - 中央社 CNA",
+          "summary": "赴港上市台資企業：跟著海外客戶需求走| 兩岸  中央社 CNA",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yN0lEY0Q2SmVqckltNGgtTEFRelZTdkUzcEtaOUYtNlR0YzNpblJuSWhSc1FFelI3OUlwRUY5MC1FQjQ0T2p2aHRYV2dkMmpGZG1wUlZCV2FSandya0E?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 11:53:00 GMT"
         }
       ]
     }
