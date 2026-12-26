@@ -1,197 +1,4 @@
 {
-  "2026-09-28": {
-    "hk": {
-      "categoryName": "本地新聞（香港）",
-      "articles": []
-    },
-    "world": {
-      "categoryName": "國際新聞",
-      "articles": [
-        {
-          "title": "在也門前線城市內部，胡塞武裝分子爭奪控制權",
-          "summary": "在進入也門衝突地區的罕見情況下，英國廣播公司與親政府士兵一起前往前線。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw98005ndz7no?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sun, 27 Sep 2026 21:16:31 GMT"
-        },
-        {
-          "title": "陷入困境的塞爾維亞總統辭職，為提前選舉鋪平道路",
-          "summary": "亞歷山大·武契奇（ Aleksandar Vučić ）的政府一直受到長期抗議腐敗指控的困擾。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckpq0g7z5pjjo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sun, 27 Sep 2026 20:04:21 GMT"
-        },
-        {
-          "title": "教宗說，當他訪問盧爾德時，必須根除虐待的「禍害」",
-          "summary": "教宗利奧在領導法國成千上萬的崇拜者參加的儀式之前，與主教們進行了交談。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y5nj8ejj8o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sun, 27 Sep 2026 19:47:21 GMT"
-        },
-        {
-          "title": "一人死亡，北極風暴襲擊紐約和新澤西",
-          "summary": "從緬因州到維吉尼亞州，數以千萬計的人發現自己身處強大的天氣系統中。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wxxzn5jndo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sun, 27 Sep 2026 23:37:26 GMT"
-        },
-        {
-          "title": "為什麼有些印度公務員因工作而成為英雄",
-          "summary": "在一個經常以繁文縟節和精疲力竭的延遲為特徵的系統中，被視為遵守規則的軍官得到了奉承。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw980vje6l3eo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sun, 27 Sep 2026 23:01:37 GMT"
-        },
-        {
-          "title": "世界新聞日老闆表示，新聞媒體必須保持相關性，否則「社會將會掙扎」",
-          "summary": "世界新聞日旨在強調新聞提供者在調查和解釋重要事件方面的作用。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmwyz9q3l6pno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sun, 27 Sep 2026 23:27:22 GMT"
-        },
-        {
-          "title": "觀看： BBC從葉門戰爭升級的前線報導",
-          "summary": "在進入也門衝突地區的罕見情況下，英國廣播公司與親政府士兵一起前往前線。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/crp3kgjygnkeo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sun, 27 Sep 2026 21:00:06 GMT"
-        },
-        {
-          "title": "觀看： SpaceX 13次星艦試飛的起起落落",
-          "summary": "英國廣播公司（ BBC ）的裏奇·博萊託（ Ricky Boleto ）看到了之前SpaceX測試飛行的情況。",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cm0e30lpngxpo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Sun, 27 Sep 2026 20:05:07 GMT"
-        }
-      ]
-    },
-    "finance": {
-      "categoryName": "財經新聞",
-      "articles": [
-        {
-          "title": "「我想讓她感到驕傲」：我的母親是一位離婚者，她去世了，我是她的遺囑執行人。我需要提交遺囑認證嗎？",
-          "summary": "“唯一的債務是水電費和信用卡賬單，我們會還清的。”",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/i-want-to-make-her-proud-my-mother-a-divorcee-died-and-im-her-executor-do-i-need-to-file-for-probate-a39b1123?mod=mw_rss_topstories",
-          "publishedAt": "Sun, 27 Sep 2026 22:00:00 GMT"
-        },
-        {
-          "title": "「我們量入為出」：身為牧師，我賺了 3 萬美元，而且仍然舒適地退休了。為什麼不告訴別人呢？",
-          "summary": "“作為一個國家，我們已經變得危險地舒適。”",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/we-lived-within-our-means-i-earned-30-000-as-a-pastor-and-still-retired-comfortably-why-dont-you-tell-people-that-6b9f231e?mod=mw_rss_topstories",
-          "publishedAt": "Sun, 27 Sep 2026 21:45:00 GMT"
-        },
-        {
-          "title": "美元的「死亡十字」即將到來。為什麼川普會高興。",
-          "summary": "現在別看，但有一些技術原因可以相信，美國財政部長斯科特·貝森特向金融市場宣布“我現在是房子”是正確的。",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/a-death-cross-is-coming-for-the-dollar-why-trump-will-be-happy-0766303d?mod=mw_rss_topstories",
-          "publishedAt": "Sun, 27 Sep 2026 19:21:00 GMT"
-        },
-        {
-          "title": "社會安全多付我 82 歲的母親 2 萬美元。她的财务状况中还隐藏着什么？",
-          "summary": "“我母親有退休金、社會安全、投資和一套可能價值超過 100 萬美元的房子。”",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/she-gave-a-neighbor-2-000-social-security-overpaid-my-mother-82-by-20-000-what-else-is-hiding-in-her-finances-1b54977f?mod=mw_rss_topstories",
-          "publishedAt": "Sun, 27 Sep 2026 16:45:00 GMT"
-        },
-        {
-          "title": "我和我先生都50多歲了，沒有孩子。我們有 200 萬美元的 IRA 和 401(k)。我們真的需要遺囑嗎？",
-          "summary": "「我們沒有債務，擁有我們的主要房屋、度假屋，以及我母親在另一個州的家。」",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/my-husband-and-i-are-in-our-50s-and-have-no-kids-we-have-2-million-do-we-need-a-will-62fb422f?mod=mw_rss_topstories",
-          "publishedAt": "Sun, 27 Sep 2026 16:00:00 GMT"
-        },
-        {
-          "title": "「這似乎不公平」：我已經退休了，而且有很多錢。為什麼我沒有資格獲得零售信用卡？",
-          "summary": "“我根據需要從個人退休帳戶中提取資金，用於家庭維修、旅行和其他較大開支。”",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/it-doesnt-seem-fair-im-retired-and-have-plenty-of-money-why-cant-i-qualify-for-a-retail-credit-card-8a58eda3?mod=mw_rss_topstories",
-          "publishedAt": "Sun, 27 Sep 2026 16:00:00 GMT"
-        },
-        {
-          "title": "我的朋友得了絕症。她應該賣掉她的出租屋並支付 10 萬美元的資本利得嗎？",
-          "summary": "“她的小兒子住在公寓裡，但想和朋友搬到其他地方。”",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/my-friend-is-terminally-ill-should-she-sell-her-rental-home-and-pay-100-000-in-capital-gains-8568aada?mod=mw_rss_topstories",
-          "publishedAt": "Sun, 27 Sep 2026 15:15:00 GMT"
-        },
-        {
-          "title": "我今年 77 歲，靠社會安全支付房租並生活，但我幫助無家可歸的人。為什麼這麼多人挨餓？",
-          "summary": "“我是一名退休的老年人，過著支票般的生活。”",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/im-77-pay-rent-and-live-off-social-security-but-i-help-homeless-people-why-are-so-many-people-going-hungry-5818465f?mod=mw_rss_topstories",
-          "publishedAt": "Sun, 27 Sep 2026 15:00:00 GMT"
-        }
-      ]
-    },
-    "ai": {
-      "categoryName": "AI 相關新聞",
-      "articles": [
-        {
-          "title": "亞太地區勒索軟體事件月增近27%，臺灣事件數排名第三",
-          "summary": "網路安全業者Group-IB近期回顧2026年8月亞太地區資安威脅，共記錄190起勒索軟體事件，較7月增加26.7%。臺灣當月有20起，在報告列出的國家與地區中排名第三，僅次於印度32起及澳洲24起。",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179235",
-          "publishedAt": "2026-09-28  08:09:00"
-        },
-        {
-          "title": "MIND募資7,200萬美元，以AI代理強化企業資料外洩防護",
-          "summary": "資料外洩防護（DLP）新創公司MIND宣布完成7,200萬美元B輪募資，累計募資達1.12億美元。MIND表示，新資金將用於加速DLP平臺開發及拓展企業市場，並深化技術與通路合作，同時擴大團隊規模；過去一年該公司營收成長超過17倍，客戶數成長超過8倍。",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179209",
-          "publishedAt": "2026-09-28  08:09:00"
-        },
-        {
-          "title": "簡化M365組態與資安防護，網達先進推微軟雲端服務代管方案",
-          "summary": "成立至今已將近30年的Logicalis（網達先進科技），今年下半在臺灣開始主推代管微軟雲端服務Microsoft 365的解決方案，這項產品稱為Managed Microsoft Services for Microsoft 365 Powered by CoreView（MMS for M365治理服務 Powered by CoreView），顧名思義，當中搭配專攻Microsoft 365",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/review/179236",
-          "publishedAt": "2026-09-27  06:09:02"
-        },
-        {
-          "title": "Anthropic向Akamai採購116億美元CPU算力，取得最高5%認股權",
-          "summary": "雲端服務暨資安業者Akamai周四（9/24）宣布，擴大與Anthropic的合作，後者將在未來7年採購總值116億美元的雲端運算服務，以滿足持續成長的CPU工作負載需求。雙方合作規模未來還可能增加至約200億美元，Anthropic並取得認購Akamai最高約5%股權的權利。",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179230",
-          "publishedAt": "2026-09-25  03:09:48"
-        },
-        {
-          "title": "Google推出Gemini Live Avatar，讓AI代理人有臉、有表情，還能即時對話",
-          "summary": "Google周四（9/24）宣布推出Gemini 3.8 Live with Live Avatar，為對話式AI加入即時生成的虛擬人物形象，讓AI代理人不只能聽、能說，還能透過臉部表情及嘴型與使用者互動，並在對話過程中呼叫工具執行任務，目前已於Gemini Enterprise中提供。",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179229",
-          "publishedAt": "2026-09-25  03:09:10"
-        },
-        {
-          "title": "Google太空資料中心計畫邁入實測，下周發射首顆AI衛星",
-          "summary": "Google周四（9/24）宣布，旗下太空AI運算專案「太陽捕手」（Project Suncatcher）即將進入實際測試階段，預計下周透過SpaceX的Transporter-18任務，發射首顆搭載Google張量處理器（TPU）的原型衛星，測試AI晶片在太空中的運作表現。",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179228",
-          "publishedAt": "2026-09-25  03:09:32"
-        },
-        {
-          "title": "Docker Cloud Sandboxes上線，AI代理環境可在本機與雲端雙向搬移",
-          "summary": "Docker推出Cloud Sandboxes雲端沙箱服務，將原本在開發者電腦執行的Docker Sandboxes隔離環境延伸到Docker管理的雲端運算資源。開發者可讓AI程式開發代理在雲端執行大型程式修改、測試等工作，並使用sbx move指令，在本機與雲端之間搬移沙箱環境。",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179227",
-          "publishedAt": "2026-09-25  11:09:24"
-        },
-        {
-          "title": "AWS CloudWatch Omni納入AI代理品質測試，可比較模型與提示詞表現",
-          "summary": "AWS擴充Amazon CloudWatch可觀測性服務，推出CloudWatch Omni，將AI代理與應用程式監控整合到同一環境。除了記錄延遲、詞元（Token）用量與工具呼叫等執行情況，CloudWatch Omni還能評估代理回答品質，並比較不同提示詞、模型與代理設定的結果，協助開發團隊找出版本變更後的品質退化問題。",
-          "source": "iThome",
-          "url": "https://www.ithome.com.tw/news/179226",
-          "publishedAt": "2026-09-25  11:09:59"
-        }
-      ]
-    },
-    "china": {
-      "categoryName": "大中華新聞",
-      "articles": []
-    }
-  },
   "2026-09-29": {
     "hk": {
       "categoryName": "本地新聞（香港）",
@@ -27226,6 +27033,313 @@
           "source": "Google News 中國",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EREVOOUZqRXpnS1BTYVZCdFFLejdsZVV4dzk1SjBLdnFCd09CTlZyOUhLODdiWnc3LXp2VXhfRnVhS1VISUtOeWd5dXVVQnN5cW51QUZMWFRidnVuNGhVMUtraWVkTnJya1RXX1dIYnlsb0NlUWhZ?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT"
+        }
+      ]
+    }
+  },
+  "2026-12-27": {
+    "hk": {
+      "categoryName": "本地新聞（香港）",
+      "articles": [
+        {
+          "title": "五年規劃「+旅遊」③/融合中西從茶餐廳到舌尖非遺美味道來香港故事- 港聞 - 大公文匯網",
+          "summary": "五年規劃「+旅遊」③/融合中西從茶餐廳到舌尖非遺美味道來香港故事- 港聞  大公文匯網",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1RURUbUE3T1JhY0ZSS2FhQWxFMV9KSllTU3ZXV1hqcnF4UWQ5UTlfRmx1Zm5hMjlQaU5lWW9YRWxaS1Bta002LTg3Y1V4VDVDVEpIQ2kwSGNtQjBQTXRrejZDT1Zka2t4djRRd01Md01tdjJC?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 20:22:41 GMT"
+        },
+        {
+          "title": "香港電台第五台戲曲天地節目表 AM783 / FM92.3（天水圍） / FM95.2（跑馬地） / FM99.4（將軍澳） / FM97.3（屯門、元朗西） - 香港文匯報",
+          "summary": "香港電台第五台戲曲天地節目表 AM783 / FM92.3（天水圍） / FM95.2（跑馬地） / FM99.4（將軍澳） / FM97.3（屯門、元朗西）  香港文匯報",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MOENIdUFqdXVrTURyUWNhWk9WRjdMdVZDWWhMMUIxbHJxTkFnR2tncFQ0VzFXY0VaZDd4eG5JbWxnY3Y2OEFVZHJPNW51eUdsYmIyODd1ME9uZ2tydVUwQnNGZFdaeTg4ems0NFBvRDRiTXJhSGpj?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 20:19:22 GMT"
+        },
+        {
+          "title": "特首述職/港政界：全力支持特區政府落實好首個五年規劃不斷破解民生難題讓市民共享紅利- 港聞 - 大公文匯網",
+          "summary": "特首述職/港政界：全力支持特區政府落實好首個五年規劃不斷破解民生難題讓市民共享紅利- 港聞  大公文匯網",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84WC0xc21ITVFHT25za2l4M0g4MWgzWXIxOGtuSDN0UjI5cFRoeHpDeGltTEw3dVVQQUlJVzlKcHJJRjE3M2JLdVIxT21xUnFja1FiQWFfZVNOZURYczlQQzlWU1ZSV0VrMl9ZbjhyRTNpdmJV?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 20:27:56 GMT"
+        },
+        {
+          "title": "大牌檔故事①/僅餘16間後繼無人？ 茶香撲面鑊氣暖心留住大牌檔港味- 港聞 - 大公文匯網",
+          "summary": "大牌檔故事①/僅餘16間後繼無人？ 茶香撲面鑊氣暖心留住大牌檔港味- 港聞  大公文匯網",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tRmJFd2ZTSElZWnBJQzdQbFZLV2Y3TjlMSWpqRUNFQUg0R0NFbGdFX3BDWUx4ZVFLUlFyVXNqNzhSOXhQRmx3cllKLXdSM1J5M25TT2g4X2xHRDhLN21OdmRGdVZ2YXZJMmU3d3RSUU1vMVlo?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 20:27:23 GMT"
+        },
+        {
+          "title": "超級厄爾尼諾②風險管控/惡劣天氣趨頻密 經濟損失巨大 亞洲九成災害未受保 港拓綠色融資機遇大 - 大公文匯網",
+          "summary": "超級厄爾尼諾②風險管控/惡劣天氣趨頻密 經濟損失巨大 亞洲九成災害未受保 港拓綠色融資機遇大  大公文匯網",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zYTF6bjl3akNncWRHdFFGLXBHQ0tuc1JsZnV3aVJ2R3pSeG1mVHc4SjR1bXJEYnZCYzZTVThDYUs2aFBwV1JhSlVFVVhLTHZuem03b2gwdGFNcnJmVVlDRE9rVFp2M2pxTVlkam1JcVlteFhN?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 20:21:45 GMT"
+        },
+        {
+          "title": "近期資料外洩事件（部分） - 大公文匯網",
+          "summary": "近期資料外洩事件（部分）  大公文匯網",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mMVZMR0c4YUZyMGVfaUg3TkJYNHY1RFNIV05QZFl0UXRCaUJGRlhuS1dTZWJkVXFiYXJlaEh3eU96TExEcmJUeGFpY2F2MzRuY2lpSkJKN05xbmc2YlUxVzJ4S3BaUnB6WW9XY1RpWVZlbDJ4?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 20:28:33 GMT"
+        },
+        {
+          "title": "北海道暴風雪 香港飛札幌國泰航班需轉飛東京再赴札幌 - Yahoo",
+          "summary": "北海道暴風雪 香港飛札幌國泰航班需轉飛東京再赴札幌  Yahoo",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNRS1SbFdrMk5EOGExXzc4QTI0bFNreVRLUHdEeUN1X0FxNmFCamVYZWhQQ1BvOEUxUXRvZG1kTWRaOXhDUkU1eFFKUzNnTEdyV3o3ajg5cTBwQlVYenU4N0toM3dvTTNZWWY5NERhWW1sZUF6d0xEb0h5bGFHbVo3RC1qdHRpY3RPUHNLU1p6V2owYzlBdE8yLXAxdWkzVEtLTFFuZWE0S21ZQWlVdHkzN3V1TmR4MUtjMXhOWXROc3NBbXlWRVdmYk9hd0RpaEItZV92RWtTTmRtMTVjVGo2cjZnQUlQeFF5NzdXczBNRjFXaVozM296VkNzMmxBUWZUTTd4ZC1JUHNadXNRWjM2UnMtcnpBdnp1OXMzdVNJV2ZTZldGeVo5OG9qeFZPVGFQUWQxblFoOGpQNlVVSE5Td0REQXR3b2tZcnF4NDJFTjJfak01Q2xsc05QT1czaGNjVFV4YmNydm9UMmZaYkV1OTIxLU8?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 13:10:34 GMT"
+        },
+        {
+          "title": "北海道暴風雪 香港飛札幌國泰航班改道降落東京 - Now 新聞",
+          "summary": "北海道暴風雪 香港飛札幌國泰航班改道降落東京  Now 新聞",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3a1NwNW9vRjEtT0Q3MkdrbHV6bDBlUUFUQVBvTk9FeWpDMzB4MjJiNmZtUGdWTHRYNWk1SXJuY3oyUU5CR2FEUU56eDRIb0k3WDItbXBxRjhIZkxybHJZZDNR?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 12:03:34 GMT"
+        }
+      ]
+    },
+    "world": {
+      "categoryName": "國際新聞",
+      "articles": [
+        {
+          "title": "以色列表示，真主黨的最高軍事指揮官成為空襲的目標。",
+          "summary": "這是自加迪·艾森科特 (Gadi Eisenkot) 本月稍早就任以色列總理以來，以色列對真主黨發動的最重大攻擊。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Sat, 26 Dec 2026 21:38:10 GMT"
+        },
+        {
+          "title": "巴勒斯坦官員向英國廣播公司 (BBC) 表示，土耳其因擔心以色列暗殺，而對哈瑪斯領袖實施保護。",
+          "summary": "該官員聲稱，土耳其告訴哈立德·哈亞 (Khalil al-Hayya)，他們追蹤到一些秘密訊息，顯示以色列密謀在該地殺害哈瑪斯領導人。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Sat, 26 Dec 2026 19:03:59 GMT"
+        },
+        {
+          "title": "聖誕節假期結束後，抗議活動再次導致道路封鎖，貝魯特暫停所有航班。",
+          "summary": "在真主黨與政府多年來最激烈的對峙中，旅客被迫步行拖著行李。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Sat, 26 Dec 2026 23:03:13 GMT"
+        },
+        {
+          "title": "奈及利亞發生踩踏事件，造成 21 名等待食物和聖誕禮物的人喪生。",
+          "summary": "該事件發生在奈及利亞南部發生類似事件導致至少 19 人死亡的隔天。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Sat, 26 Dec 2026 20:45:16 GMT"
+        },
+        {
+          "title": "影片：印尼監視器拍下的山崩畫面",
+          "summary": "曼德 (Mandeh) 地區的土石流導致停電，並損壞了道路和車輛。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Sat, 26 Dec 2026 20:33:37 GMT"
+        },
+        {
+          "title": "特朗普考虑对古巴动武 美军近20架空中加油机向佛罗里达州集结",
+          "summary": "美国总统特朗普考虑是否对古巴采取军事行动之际，法新社周六(12月26日）对飞行数据的分析显示，过去24小时内，美军已从美国各地向邻近古巴的佛罗里达州多座基地调派近20架空中加油机。",
+          "source": "RFI 法廣",
+          "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261226-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%AD%A6-%E7%BE%8E%E5%86%9B%E8%BF%9120%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%9C%BA%E5%90%91%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E%E9%9B%86%E7%BB%93",
+          "publishedAt": "Sat, 26 Dec 2026 21:17:30 GMT"
+        },
+        {
+          "title": "波兰称一架俄罗斯无人机侵犯其领空并坠毁",
+          "summary": "波兰军方周六（12月26日）通报，一架俄罗斯无人机侵犯波兰领空，随后在波兰境内坠毁。近期，俄罗斯与其周边北约成员国之间的紧张关系不断加剧。",
+          "source": "RFI 法廣",
+          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%B3%A2%E5%85%B0%E7%A7%B0%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BD%97%E6%96%AF%E6%97%A0%E4%BA%BA%E6%9C%BA%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A2%86%E7%A9%BA%E5%B9%B6%E5%9D%A0%E6%AF%81",
+          "publishedAt": "Sat, 26 Dec 2026 21:21:31 GMT"
+        },
+        {
+          "title": "华为22岁女员工疑遭霸凌坠楼身亡，中国年轻人的职场困境再引关注",
+          "summary": "长期以来，劳工议题一直是中国社会颇具争议的议题之一，往往能带来激烈的讨论，这次也不例外。星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。",
+          "source": "RFI 法廣",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261226-%E5%8D%8E%E4%B8%BA22%E5%B2%81%E5%A5%B3%E5%91%98%E5%B7%A5%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E8%81%8C%E5%9C%BA%E5%9B%B0%E5%A2%83%E5%86%8D%E5%BC%95%E5%85%B3%E6%B3%A8",
+          "publishedAt": "Sat, 26 Dec 2026 21:48:37 GMT"
+        }
+      ]
+    },
+    "finance": {
+      "categoryName": "財經新聞",
+      "articles": [
+        {
+          "title": "台股盤前／費半尾盤翻黑！台積電期貨跌17元 台股明開盤恐不妙 - Yahoo股市",
+          "summary": "台股盤前／費半尾盤翻黑！台積電期貨跌17元 台股明開盤恐不妙  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQS0pTYTc1UTJUNjFXeFM4WVQ5LUx3M2JSX0tSSjZsaHBXR3VZQ1Y1RkY5SHQ2TDZ1Y3dRTzZ4eVZEQWo1Zmx5WTZsRC1OQlVYUWUwWEwtaFVxZGFYVlVzNHlVMTJjZHJFTDUwSGtZSjh5dmZNelcxbmVzMDlvUzhjVEZQSWwtN1lsSlo4MGNKSnBySkwtSU5KeVJYVjVmMmE1Qm9xMTVrV1Fza3ZYSFhCRWsyRlJXS0Z6RmJQcGZfTWxqcnpCQVdIYVFadDVFS1hvZ20xYWtuRzN2T2VESU80TFdVVi1TQVNyWG02Nnd6dW1RMHVKRmgwTHdaVnd4UmtrNmJ0X0Rrb3dCNWU3eHNCZUEtTEtZN01FVE5oVjBINEFNNzJuZ0w4Q2ZOV3dZcWRPaUh3MGd1TER6WnFiWk9QalJIREpBX3lnME5aa2ctWnRvR05MVFA5SUxncDBmczIyLTVZM3NDRk40bUVRbGxqNVVTbFFfUFdlQzBwb2NBWFlPeG01a3Bz?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 23:07:00 GMT"
+        },
+        {
+          "title": "美股若迎來熊市 外媒剖析避免「恐慌殺跌」成贏家關鍵 - Yahoo股市",
+          "summary": "美股若迎來熊市 外媒剖析避免「恐慌殺跌」成贏家關鍵  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxONnpvMmRKS25MNElCTEFCWVhCVUxqWndFbjdDNGRKT0Z2S2VBV2lPbVhaRWFQbVRxRmRzcHh3WE5pNHQzRGU3OWNtWjExUFVON091aWg5WjU5cWlBTmd5WFlxSnQ3b2s4TUtHTDNwUkMxYVJOWmsxcUNZMW5yMTF3ZVUyLUVhSFphUG1nTFktdGlvOXBqanl4SDRJdVRKNDcySkhGN3JNSFp3OVRjd2kyVENaWVF2dmNsZC1Md3MwT1h1U2dLQVlRVk13LWJhOW8tTFRGY0VsZ25wWFR1bENZMkxfVE1NV2dfU25FNjNLSm5FcHVadXFscmlnV3dPVUc0RmQ4ay1XSHJUdnBYczFydFNDTEdhaWRaRlBsN0JrekVPS1RCUVQzcTk0T3Y4NHdfRXFLUS1meDlHeFlfMkdMeTRHV2kxRzg1QnVEY2NaUjRvVi1FZXdxelI5NjBuSUJiRHJ0YVhQOA?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 16:18:21 GMT"
+        },
+        {
+          "title": "大人的聖誕交換禮物！互送台股砸一萬抱整年、「爛股王」請客 網笑：買這家算不算作弊 - Yahoo股市",
+          "summary": "大人的聖誕交換禮物！互送台股砸一萬抱整年、「爛股王」請客 網笑：買這家算不算作弊  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOYkgyeUxjb2lXcE5SaUppMkZ1elZoTXExcDFjSk5rYXJseDBwQjNsc0hlNVo5eTBJN0E4VGJ6bGZtOVM0WnFnaXRBUnRYUUJ1NXBzd1lpM2dXVXVtN2xZZS1JMkEwZDlJczc4RXVxSm93VHBnNnJFRFphaWxYRG9oM2JwRDFodWc4QWF2cTdJNEM4UHc0SzVNTDAwaTN5MGhFY01JUTVmOXJxUmhIUHJnOF91OGpUNm8wSE5DZlNIa29FcUlXOVZSbmp5NXhFQzJReERkNVRFcEhCVm5PSENoNXZlR0xqeDZvWkJnWDQ2WUVZZjNMa0E5dk1HRU5tY1ZTcUlHMnR4eTE5Yk5pUkxWcXpzNkoxUS1ENF9pOTBURkJiSi1fRUF5eDZlMTd4bmNsMzNpcnpZZkNDU3Qtb1BkVlR0aUdWNnRJX2NnR044TExzSkVuVTJGMTlMWHY3VEQ0clR5Zk1sUDRFb196RzkzYmFSamI?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 13:50:00 GMT"
+        },
+        {
+          "title": "台股ETF新兵！00428A 1月4日開募2026最後3個交易日看這裡年初換股效應要注意聯準會12月升息會議紀錄出爐揭露2027升息節奏關鍵細節中油宣布油價凍漲！｜投資早知道 - Yahoo股市",
+          "summary": "台股ETF新兵！00428A 1月4日開募2026最後3個交易日看這裡年初換股效應要注意聯準會12月升息會議紀錄出爐揭露2027升息節奏關鍵細節中油宣布油價凍漲！｜投資早知道  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMigAdBVV95cUxOQkEyMTZJZ3hXZEpUcXpoY2NyZnBqVjNCVmNBSFlQclExWXJkeVYxX05iVUhKTzBzUmlQbXRrclFyRTIxUW9MZXhRY0lJejRjNW1xNnp2b3M1cHpmZVdzUHQ4QkJJd3pIRWJ3aldKZnhJaDFMNWhESDhDVUpzcmJhQUp0OVRNdkFjTkVfWTVrLTc1b1pxZE1FZlV1RGM3elQyREMxY1UwZ2pmTkhXOEZyckFfYlpCQXpNVnFuaHRtMlhRbXlMRDhTSkhaOVc0cVk0bG5rRmJqM3NGaHd4XzRQQkNtWUhTNjhoc1lnVk5INVNVNnQwdXYwbUZOSkoyU1ltQnpUaXo3QTN0UWFqQ0NYU25hU3Vwc0szelJLeXhIdEVuc0JNVVZTcW9pQmtWMDUwb0o5T3NDWWo2ODBTNEFLcVU4RzVYVTE1anVMMzBLMWNoRFFNWjU4VGpYRWF2bGxFYUlDQ1FwSmpHbGJfcU10STNROXRnWng3bEJvWkNvVFZkWmNaYmZXclBKV24yZXAyNGozNVBKc0VieGxpQ2tVZ1N1MWp0RGVnTkxMZi1zX0s5Wl8xdDctX3M0VXBIZjUzQk55cHpGUEw4S25RbGpMVnJDYlZCV3B6emNDX2FUUHdLZEZmdFNPN0gtLWJoSmRwT1U5VEFoR3Z0ZDJsNDI3NDJ0TDdxMnVwOXlGMFI2TTQzOUlQZUJXZUgxQTFieTgxTmZMMFE3LTBLNlkyXy1WeW8ybHVMWVh1bVRIcXdzRENjaThSOGJpbURvR2dFX0ZQQXZ1VkhJc2Iwdlowem9hSWgwSnNPaENUMGZGQzhJRGRGVjdKLWhERHVyd3JLZnhSLUNkeHhyU3FjbS13WmVFQ3AwanladjNycUtDQW1GZHp0bUVFV3FyTjJ0NzVqOW5kelRpLXBudS1Ea0hTZ3c4NFF1TV9lQWRtdXVFRGV3X1RWVDY1MVhjVG00MWJ0QmxZVjBHRHRCZFVQWkI1LXEzUzRsMnotNVRRdnZqLUJacW16a0o3ekU4QUhnbmV1YzZIaDJMcmRMaU1GUkJEUEV1b0xpWnEwa3hOc2lXRWZRVVFBbXRMemp0NUdKVlV6VnpWNWE1d0hoLTA2VnV1ZWdJSlh4eVcwWEF2RWZpWXN4dmlhMHV2cDBhc2tpeGR2blNUeG1NN2dpQzBocC1uZTZMbA?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 11:47:27 GMT"
+        },
+        {
+          "title": "今年來資安漲91%、日本機器人漲逾24%！ 法人看好2027年4大主題ETF潛力 - Yahoo股市",
+          "summary": "今年來資安漲91%、日本機器人漲逾24%！ 法人看好2027年4大主題ETF潛力  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPWWhKalgyT3JhUnNXeWllREFlN09NVG4tQWI2XzdydG85Mm92dUpQLXJESGZJNDlvazF4dTZsSlRWWjdjWnMySHZyT3dEVjZiRDJEdDVzdVUwZGdlakJyOFIzU0FvNVBjeURrTTdBaFE4V2l3dGxvSmM5OWhVd3ZBc1NRTENad0hZNkRHUWpXdVF2eGdXNnpkc3VyNDJPUUNJR2tLNU91TUNIQ1FPaXo1MUlvRVVKS3VaR3hKdDFZN2ZIWG9KdS1tWXZwUWlxc1EtLTdsN0R2Zm5kS1dVb3BzRkgzZjFyMDQ0SE1JX05MRW5ybTEwRnBtTzlWMVhQMmNkSGo2cWZXUmtaeWtwSGg1ZnIzSGJabGFFcjdtRklsWmFRaWJaLWFqbkhXVXdHcHp3dFJ3THdYV0VJMHlFZS1fdWRJQzhDejVUcUozYWhfRXNxSXlWRjNGZG80QjE2Y3ZMUmltSllsN3MtUEc3d0VCOWNTVW9nVWRPbDNkbW41bms5dw?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 11:17:00 GMT"
+        },
+        {
+          "title": "「隨著年紀增長，這棟房子感覺越來越不友善」：我們花了 3.5 萬美元，讓我們的「永久」家園成為安全的退休居所",
+          "summary": "我們住了 30 年的家並不適合安享晚年，但我們也負擔不起搬家的費用。",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+          "publishedAt": "Sat, 26 Dec 2026 19:58:00 GMT"
+        },
+        {
+          "title": "我 39 歲的女兒年收入 11.5 萬美元，住免租金的房子，並有 3 萬美元的退休金。現在趕上還來得及嗎？",
+          "summary": "「她的雇主沒有提供任何退休計畫。」",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+          "publishedAt": "Sat, 26 Dec 2026 19:30:00 GMT"
+        },
+        {
+          "title": "我 45 歲退休時擁有 500 萬美元，且沒有任何債務。為什麼我只能說服自己花大錢搭乘商務艙？",
+          "summary": "「我無法理解花錢這件事。」",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+          "publishedAt": "Sat, 26 Dec 2026 19:15:00 GMT"
+        }
+      ]
+    },
+    "ai": {
+      "categoryName": "AI 相關新聞",
+      "articles": [
+        {
+          "title": "開源韌體coreboot 26.12支援AMD雙處理器伺服器，新增Ampere Arm處理器支援",
+          "summary": "開源系統韌體專案coreboot發布26.12版，開始支援搭載兩顆AMD EPYC 9005系列（代號Turin）處理器的伺服器，開發團隊已在AMD參考主機板上成功啟動RHEL（Red Hat Enterprise Linux）。新版也首度支援Ampere旗下的Altra及Altra Max兩款Arm架構伺服器處理器。\ncoreboot可取代傳統BIOS的部分功能，在電腦開機時負責初始化處理器、記",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181680",
+          "publishedAt": "2026-12-26  10:12:43"
+        },
+        {
+          "title": "GitHub Copilot支援在JetBrains IDE排程執行AI任務，並正式提供AI輔助核准功能",
+          "summary": "GitHub於12月24日公布旗下AI程式開發工具GitHub Copilot在JetBrains整合開發環境（IDE）的更新內容，開發者可透過Cron排程，指定AI代理執行例行任務的時間。GitHub也正式提供AI輔助核准功能，由AI評估代理呼叫工具的風險，自動核准低風險操作。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181679",
+          "publishedAt": "2026-12-25  06:12:10"
+        },
+        {
+          "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取",
+          "summary": "列印管理軟體業者PaperCut於12月24日發布資安警告，駭客已利用AI串連多個漏洞，攻擊對外開放的PaperCut NG及MF伺服器。由於安全更新預計12月29日才會釋出，該公司呼籲管理人員立即封鎖來自網際網路的連線，並檢查伺服器是否有遭入侵的跡象。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181677",
+          "publishedAt": "2026-12-25  05:12:51"
+        },
+        {
+          "title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一",
+          "summary": "Google DeepMind本週公布Security Oversight Agent（安全監督代理人）的研究，結合預設安全政策、環境檢查和AI推理的多層架構取代單一AI監控器（AI Monitor），在AI代理人採取行動前進行檢查，使開源攻擊框架的攻擊成功率降至原本的四分之一。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181678",
+          "publishedAt": "2026-12-25  05:12:55"
+        },
+        {
+          "title": "Rust 1.101開放逐一設定函式最佳化策略，兼顧執行速度與程式碼大小",
+          "summary": "Rust開發團隊12月24日發布Rust 1.101.0穩定版，開發人員可針對個別函式設定編譯器最佳化策略，選擇優先提升執行速度或縮減程式碼大小，也可單獨降低特定函式的最佳化程度，方便除錯。套件管理工具Cargo則新增清理執行檔中絕對路徑的功能，降低開發環境資訊外洩的風險。\n編譯器採用部分最佳化手法加快程式執行速度時，可能增加程式碼大小，開發人員往往得在兩者之間取捨。Rust 1.101允許開發人",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181676",
+          "publishedAt": "2026-12-25  03:12:28"
+        },
+        {
+          "title": "Nvidia App臭蟲導致消費端SSD異常寫入，單次開機應用程式寫入量達157GB",
+          "summary": "Nvidia App近日出現一項臭蟲，導致遊戲玩家截圖後，PC重開機時可能反覆重寫同一檔案數萬次，應用程式寫入量達157GB，增加SSD不必要的耗損。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181675",
+          "publishedAt": "2026-12-25  02:12:48"
+        },
+        {
+          "title": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰",
+          "summary": "美國戰爭部（Department of War，DoW）周四（12/24）公布《2026年網路戰略》的非機密摘要，將加速超級智慧（Super Intelligence，SI）的軍事應用，並引進民間企業直接支援網路作戰，由過去的被動防禦轉向主動對抗，以維持美國的軍事及技術優勢。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181674",
+          "publishedAt": "2026-12-25  01:12:09"
+        },
+        {
+          "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+          "summary": "微軟周三（12/23）公布最新資安研究，指出該公司發現數百臺因配置不當而曝露於網際網路的駭客伺服器，透過分析駭客與AI代理人的對話、配置及工作檔案，揭露AI網攻的運作方式、自主性及超低廉的攻擊成本。",
+          "source": "iThome",
+          "url": "https://www.ithome.com.tw/news/181673",
+          "publishedAt": "2026-12-25  12:12:44"
+        }
+      ]
+    },
+    "china": {
+      "categoryName": "大中華新聞",
+      "articles": [
+        {
+          "title": "中評社評出2026年兩岸關係十大新聞 - www.crntt.tw",
+          "summary": "中評社評出2026年兩岸關係十大新聞  www.crntt.tw",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fdHFaNGk5bzJ4ay10LW8wQ2FNSzZoamhHeE1PY2dSSl9hQU5xMDRZUHpPdHBIN000bU1LZmF0aEcxaHotWFV4SW9KUi1xN29SSUpGMWY1VHY?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 16:02:48 GMT"
+        },
+        {
+          "title": "我批擴權 陸結束我東海域執法 - UDN",
+          "summary": "我批擴權 陸結束我東海域執法  UDN",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pWVlKbkkyS2Q4RFFILTlnM3k2VG0zamZZUWtUSVhmakRzRTdCNWtEN2ZuTHozaTNIODdMQ0dQVnl5MTNKc19qVkhWZDIwRmRK0gFWQVVfeXFMTzVaZW0tLU54V21ZX1BJdkc0TDlRYnhxNUdZM25TM3h0Q1lxWTM5eVV1U1lYcm1HNTVVR3ZndjRHcjByM3JwZkNiSmVUWkRoN0dFQXNfYWc?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 16:00:00 GMT"
+        },
+        {
+          "title": "吳建志倡議將臺灣打造成世界民主治理典範區 籲兩岸建立首要戰略共識 - 台灣新聞雲",
+          "summary": "吳建志倡議將臺灣打造成世界民主治理典範區 籲兩岸建立首要戰略共識  台灣新聞雲",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUUjNuNlJqcE9zRXhfbVRkX3ZqSE9KTTdMemtoMGtlUGVPT0FDLU9RbHRoTTlvMVJGRS1wclNPU0VnUDdiWXVv?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 13:30:19 GMT"
+        },
+        {
+          "title": "駁斥聖多美外交部：中華民國台灣是主權獨立國家、兩岸互不隸屬| 政治 - 中央社 CNA",
+          "summary": "駁斥聖多美外交部：中華民國台灣是主權獨立國家、兩岸互不隸屬| 政治  中央社 CNA",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CZ1hBdFcxcFlDSl9vbWFPbno5TnpMN0tMSVRFVDNJN2lXLXJkSXhpclllejhxTjBYeURFa1I3RDhZeS1uZlVxSGpGS2g2N3N4dWV1ejZhYmtiNXBDTUNZ?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 02:30:00 GMT"
+        },
+        {
+          "title": "社評／兩岸產業互補強化台灣韌性- 國際 - 旺得富理財網",
+          "summary": "社評／兩岸產業互補強化台灣韌性- 國際  旺得富理財網",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Bb3FaSnRqLVFrM1hocDlrSVkxbU1NNWt4NE9nS0QyX2RGTDlUN2EyX0ZtRl9XTzZ6TU5FNk42dmR3cFBSLUNDYWQ0UjgtTHZUU0xueDBPOWNsTldaOGNReklXREUxTFc2blE?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 20:28:35 GMT"
+        },
+        {
+          "title": "圖解》兩岸統一後取締台獨政黨？海協會副會長孫亞夫拋重磅觀點：台獨人士不能參選公職| 楊騰凱 | 新聞 - 風傳媒",
+          "summary": "圖解》兩岸統一後取締台獨政黨？海協會副會長孫亞夫拋重磅觀點：台獨人士不能參選公職| 楊騰凱 | 新聞  風傳媒",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xNDA1MlI1UEszQkQzTEVzU1RLWXYzckJxNjNBTW96TXYwMUkteFlPNmNWMXdCZmZnYnJXQ3c3cVlBMGdROGt1eXhQZElHQQ?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 06:06:00 GMT"
+        },
+        {
+          "title": "駁斥聖多美「一中」謬論 外交部：中華民國台灣是主權獨立國家、兩岸互不隸屬 | 太報 - LINE TODAY",
+          "summary": "駁斥聖多美「一中」謬論 外交部：中華民國台灣是主權獨立國家、兩岸互不隸屬 | 太報  LINE TODAY",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhRkJCTk9MODYyaGhqM0R3MkI1bm5VclBxa2ZzSkhDTlVEUnVkUnVuX1BnNVM0NjhCVFFrWHNQNG5ORVVZMTFLSGxDc1oyV21uX3hDWXJn?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 04:16:45 GMT"
+        },
+        {
+          "title": "川普收縮對台政策 北京對台智囊：「以台制中」戰略不變 - 梅花新聞網",
+          "summary": "川普收縮對台政策 北京對台智囊：「以台制中」戰略不變  梅花新聞網",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0t3OVp6LWxsem5yWGY4MXNrdVMwQjVmWV9vMzRQZDEycGhwck9PbXQ0ak1pQVB3X0wweXlVSkhNMzRIWXZNWjh0OHNIdHJmVWo1NEFMb3A?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 03:34:00 GMT"
         }
       ]
     }
