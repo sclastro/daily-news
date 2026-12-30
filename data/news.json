@@ -27154,66 +27154,123 @@
   "2026-12-30": {
     "hk": {
       "categoryName": "本地新聞（香港）",
-      "articles": []
+      "articles": [
+        {
+          "title": "年終特稿：從民生就醫到產業協同 香港與內地攜手共融 - www.hkcna.hk",
+          "summary": "年終特稿：從民生就醫到產業協同 香港與內地攜手共融  www.hkcna.hk",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Nd3YxY2w3N1hRaDloaWlFT0tTdndCckZzX3FJbHRGS1REd3RFY3hLSEM2Zm94dFF5Wk1WM3hIOGNoQi1NWXo0ZGxUeHJqV0EyQkZmZGhTTlhBeUF4ajRXSkVRZ1c5dDhRQktIWG5Jaw?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 00:19:00 GMT"
+        },
+        {
+          "title": "內地新增青島等21個直達香港高鐵站點 - AASTOCKS.com",
+          "summary": "內地新增青島等21個直達香港高鐵站點  AASTOCKS.com",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOTEdHbW12cFZuSklTYTBQcHdmQlFnUFB1MzM3VE9FRzRlaFYtMzJhQ3RzVEtaUVhTMnVDNjNMTlRBdHVBdHNxS0Vrb05leWJWVzcxd0haRVRKNkdsTURteDRualEwRG1mSHhlczdvdw?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 00:48:00 GMT"
+        },
+        {
+          "title": "今晚2場 香港首次5000架無人機點亮維港 - 中國評論新聞",
+          "summary": "今晚2場 香港首次5000架無人機點亮維港  中國評論新聞",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BV2lkZGhLTktNVF9VVWpvM1NnQXltbkl2TEU4NVI3blJZMjlJX0RobXcyRWJQODhQQ2hMcFFkR2tuMTFXYUEwVXd6dTQtMEZERlVIUkVXMF9GWV9oNUQtejBn?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 01:51:40 GMT"
+        },
+        {
+          "title": "現貨黃金報3542.50 - etnet 經濟通",
+          "summary": "現貨黃金報3542.50  etnet 經濟通",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR3NFQXpsanFLV1hBdUtmQXljSFA5VmtnS1VGM1pBYzU3ZnFqRU5ZVE13UjlYY0lKQmVCLUpUaFhTMHgyRGRZdE50RWtOU1kwZmNIRXlKSVRPRTJZeXlXd0tTZ2ZVeTZjVVRrMml3NE5ES2xWSjZmVlBsclc3LXlwZURqV0QtZGUyMWsycnVrcmNGOTBGYklvWGYxQWpYbVhW?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 22:01:46 GMT"
+        },
+        {
+          "title": "特首述職｜創科業界：齊心協力全速推進北都建設培育新質生產力- 要聞 - 大公文匯網",
+          "summary": "特首述職｜創科業界：齊心協力全速推進北都建設培育新質生產力- 要聞  大公文匯網",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aNEFoMWk5T21NUEJWZmd2ZzNOVEdTbUNPZmVhOEhhUTZKXzI2d2NtdmdiMTJneUt0MjBtbjZKam5Lbkk3anY3TVVvUTJuTDNTRzNKYkd3UFBFSW4zWXd3dlN3N1hoX0xPOFhPLU1Bc04?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 00:00:03 GMT"
+        },
+        {
+          "title": "內地新增青島等21個直達香港高鐵站點財經新聞Financial News - AASTOCKS.com",
+          "summary": "內地新增青島等21個直達香港高鐵站點財經新聞Financial News  AASTOCKS.com",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTkdyWjNQbnVGSm5xTm5XTHF2dVRPQW85Ykx1VGI0UG9pWlYtcFpEMzA3SW9hLWNNZU92dkFJNV9naGw3dU81RVc2TUNRYjV5dzNHeGpVRWw2eG9Yd3hfdGhkR29DSTRhUGNVRU16U2tfWUo3QWtaeF9kc2NVcldRblhvbGE?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 00:48:00 GMT"
+        },
+        {
+          "title": "信觀點丨內地富豪「在場離岸」邏輯 - 信報網站",
+          "summary": "信觀點丨內地富豪「在場離岸」邏輯  信報網站",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQVmhTbU9kWmF5UlJNVUhLZEgxLXp2RWpLRUJ3NXpjeHMwU2xONU43QnhLWlcwanZrT0Rndm0tZW1WS3N3WnVkcU9LMTREY2I3WndHZ3NQYWVHdDgwRmwzY2ROUkhuWDRCSXBmNl9pekxTcUtFbFJBN295LTZvbGFQTEtTUkJacm53Z2tEY2xfNlhtNHhtMzRDZ05VUTY1S1NtOWdXbnhjT1BaYUhBOWwzbVZGZU5UWDJYVkJsRDYxOWRibmFEQjZaVEs0bGFDazRJaUJFWFpwMTJYbkE4cDMzSzRQUEJnbjk5bmtSVjhPby1pM3FpcnQ3U3d0Qm5tSjg1SWR5R2hpRW1PcXBxYnNkLVJPTHpZU2lGeG5yNUJpYlNXMWUydGdzbGdn?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 01:49:18 GMT"
+        },
+        {
+          "title": "理大建高速量子晶片網絡抵禦AI網攻橫跨香港東西部- 要聞 - 大公文匯網",
+          "summary": "理大建高速量子晶片網絡抵禦AI網攻橫跨香港東西部- 要聞  大公文匯網",
+          "source": "Google News HK",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rbUJQOXR2azhwS1VaQmlXODhRRW5GSVNodlNvaUNHWWFPeEJnSnlUaVVLMXJvdVpWeWNmenRDZnBSOG1fYXI1a3V2eVVvN0RTQ2xHcE85OC14S1EzQlJHU2psVXUzMUZZNFFfLVpqMDY?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 00:14:00 GMT"
+        }
+      ]
     },
     "world": {
       "categoryName": "國際新聞",
       "articles": [
         {
-          "title": "在聯合國緊急會議上，中國和俄羅斯提出激烈批評後，美國為對古巴的攻擊辯護。",
-          "summary": "聯合國秘書長安東尼歐·古特瑞斯 (António Guterres) 指責美國的空襲違反了國際法。",
+          "title": "在聯合國緊急會議上，中國和俄羅斯對美國發起猛烈批評，而美國則為其對古巴的攻擊進行辯護。",
+          "summary": "聯合國秘書長安東尼歐·古特瑞斯 (António Guterres) 指責美國這次的空襲違反了國際法。",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Tue, 29 Dec 2026 20:40:58 GMT"
+          "publishedAt": "Wed, 30 Dec 2026 01:21:28 GMT"
         },
         {
-          "title": "古巴人談到對美國空襲後可能發生的情況感到焦慮和恐懼",
+          "title": "古巴情勢反彈導致美國與歐洲盟國關係疏遠",
+          "summary": "英國廣播公司 (BBC) 的湯姆·貝特曼 (Tom Bateman) 解釋了聯合國緊急會議似乎如何使美國與其歐洲盟國疏遠。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Wed, 30 Dec 2026 01:33:11 GMT"
+        },
+        {
+          "title": "古巴人談到對美國空襲可能後果的焦慮與恐懼",
           "summary": "美國對哈瓦那造船廠的空襲讓古巴人對接下來的發展感到不確定。",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "Tue, 29 Dec 2026 21:34:32 GMT"
         },
         {
+          "title": "Google 表示，尖端 AI 程式碼在聖誕節駭客攻擊中遭竊",
+          "summary": "這起資料外洩事件加劇了一波與先進新興人工智慧系統的興起有關的網路攻擊。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Wed, 30 Dec 2026 02:07:18 GMT"
+        },
+        {
+          "title": "收養權倡導者菲洛米娜·李 (Philomena Lee) 去世，享壽 93 歲",
+          "summary": "她尋找被迫送養的兒子的故事，啟發了奧斯卡提名電影《菲洛美娜》（Philomena）。",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Wed, 30 Dec 2026 00:47:02 GMT"
+        },
+        {
+          "title": "世界末日？為什麼有些專家感到擔憂，而其他專家卻不以為然",
+          "summary": "2026 年出現了關於世界末日的末日預言。真正的威脅是什麼？",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Wed, 30 Dec 2026 01:03:49 GMT"
+        },
+        {
           "title": "美國東北部暴風雨造成四人死亡，西岸正嚴陣以待更惡劣的天氣",
-          "summary": "美國東部部分地區在上週已遭受強烈風暴的侵襲，如今又因近期惡劣的天候而面臨停電和道路淹水的困境。",
+          "summary": "美國東部部分地區上週已遭受強烈風暴的侵襲，如今又因近期惡劣天氣而面臨停電和道路淹水的困境。",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "Tue, 29 Dec 2026 23:46:29 GMT"
         },
         {
-          "title": "為什麼美國要對古巴發動攻擊？我們目前掌握了哪些資訊？",
-          "summary": "川普表示，在多日來有關將發動軍事行動的揣測之後，美國對哈瓦那的一處海軍設施發動了攻擊。",
+          "title": "11 歲男童成為蒙古最高佛教領袖",
+          "summary": "2023 年，達賴喇嘛公開承認該名兒童為博格德 (Bogd) 轉世系統的最新轉世靈童。",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "Tue, 29 Dec 2026 19:26:38 GMT"
-        },
-        {
-          "title": "白宫面临新的压力，被要求提供古巴构成严重的威胁证据",
-          "summary": "周二，白宫面临新的压力，被要求提供证据，证明古巴构成的威胁严重到足以成为美国周一发动空袭的理由。与此同时，美国民主党人对特朗普总统的论据提出质疑，美国的盟友则呼吁各方保持克制。",
-          "source": "RFI 法廣",
-          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261229-%E7%99%BD%E5%AE%AB%E9%9D%A2%E4%B8%B4%E6%96%B0%E7%9A%84%E5%8E%8B%E5%8A%9B%EF%BC%8C%E8%A2%AB%E8%A6%81%E6%B1%82%E6%8F%90%E4%BE%9B%E5%8F%A4%E5%B7%B4%E6%9E%84%E6%88%90%E4%B8%A5%E9%87%8D%E7%9A%84%E5%A8%81%E8%83%81%E8%AF%81%E6%8D%AE",
-          "publishedAt": "Tue, 29 Dec 2026 23:09:06 GMT"
-        },
-        {
-          "title": "维也纳爱乐乐团挺俄罗斯音乐家索希耶夫指挥新年音乐会， 乌克兰反对",
-          "summary": "维也纳爱乐乐团周二力挺俄罗斯音乐家图甘·索希耶夫（Tugan Sokhiev）执棒著名的新年音乐会。此前，乌克兰广播机构曾表示，由于这一人选问题，他们将不会转播这场音乐会。",
-          "source": "RFI 法廣",
-          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261229-%E7%BB%B4%E4%B9%9F%E7%BA%B3%E7%88%B1%E4%B9%90%E4%B9%90%E5%9B%A2%E6%8C%BA%E4%BF%84%E7%BD%97%E6%96%AF%E9%9F%B3%E4%B9%90%E5%AE%B6%E7%B4%A2%E5%B8%8C%E8%80%B6%E5%A4%AB%E6%8C%87%E6%8C%A5%E6%96%B0%E5%B9%B4%E9%9F%B3%E4%B9%90%E4%BC%9A%EF%BC%8C-%E4%B9%8C%E5%85%8B%E5%85%B0%E5%8F%8D%E5%AF%B9",
-          "publishedAt": "Tue, 29 Dec 2026 21:43:54 GMT"
-        },
-        {
-          "title": "台湾问题：“特朗普不断向中国让步，习近平取得重要外交胜利”",
-          "summary": "法国世界报网站周二刊出的文章表示，美国总统特朗普在台湾地位问题上不断向中国让步，习近平取得重要外交胜利。\n \n该报表示，2026年，随着中国国家主席习近平与美国总统特朗普多次会晤，在台湾地位问题上，特朗普在公开讲话中越来越接近中国的立场，特朗普甚至多次表示台湾属于中国。这与美国长期以来维持台海现状、避免明确支持中国大陆控制台湾的政策存在明显的差异。对北京来说，这意味着一项重要的外交成果，也显示出习",
-          "source": "RFI 法廣",
-          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261229-%E5%8F%B0%E6%B9%BE%E9%97%AE%E9%A2%98-%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8D%E6%96%AD%E5%90%91%E4%B8%AD%E5%9B%BD%E8%AE%A9%E6%AD%A5%EF%BC%8C%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%8F%96%E5%BE%97%E9%87%8D%E8%A6%81%E5%A4%96%E4%BA%A4%E8%83%9C%E5%88%A9",
-          "publishedAt": "Tue, 29 Dec 2026 23:00:54 GMT"
-        },
-        {
-          "title": "俄罗斯与乌克兰计划于12月30日和31日再次交换战俘",
-          "summary": "俄罗斯首席谈判代表弗拉基米尔·梅金斯基周二在通讯平台“电报（Telegram）”上表示，俄罗斯和乌克兰将于12月30日和31日再度交换战俘，人数为1400人。",
-          "source": "RFI 法廣",
-          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261229-%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%8E%E4%B9%8C%E5%85%8B%E5%85%B0%E8%AE%A1%E5%88%92%E4%BA%8E12%E6%9C%8830%E6%97%A5%E5%92%8C31%E6%97%A5%E5%86%8D%E6%AC%A1%E4%BA%A4%E6%8D%A2%E6%88%98%E4%BF%98",
-          "publishedAt": "Tue, 29 Dec 2026 22:56:47 GMT"
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Wed, 30 Dec 2026 02:07:07 GMT"
         }
       ]
     },
@@ -27221,60 +27278,60 @@
       "categoryName": "財經新聞",
       "articles": [
         {
-          "title": "我哥哥好心收留了我們的父親，但現在他卻要把我的姊妹們趕出我們的家。我能做些什麼？",
-          "summary": "「他給了他們到 2027 年 3 月的搬遷期限。」",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-          "publishedAt": "Wed, 30 Dec 2026 00:00:00 GMT"
+          "title": "2026/12/30 早晨財經重點 - vocus.cc",
+          "summary": "2026/12/30 早晨財經重點  vocus.cc",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9naVNIRnhkeE9Qd3lVN29zdUstd1JfT2E3bFgybC1wSTEzdERVVjQ2SG52M0RDa0JzMC1zVnVGWWRldXpYNjE0Ny1veWVPT0pPZVFPcVpjSHY0U3lncEHSAWNBVV95cUxNWFlleV9RVU4wUTU5LXY0MjlqZ2Jfc1owZE9OY1cwT3VGRVhBUXE2d0dqSlhxenpBUzFENFZwNTlGNXZtU050MGhKZy1FUk15SW1IQW11SEVaeFhZVUQ1ZFRKLUU?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 22:20:45 GMT"
         },
         {
-          "title": "退休人員擔心他們的 401(k) 退休計畫會用罄。那為什麼我們其他人會認為自己的薪水是取之不盡的呢？",
-          "summary": "「靠一筆錢過活比擔心自己是否能賺到這筆錢要容易得多。」",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-          "publishedAt": "Tue, 29 Dec 2026 23:45:00 GMT"
+          "title": "全球經濟指標 - 鉅亨網",
+          "summary": "全球經濟指標  鉅亨網",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 21:40:57 GMT"
         },
         {
-          "title": "我已故的哥哥將他 70% 的遺產留給了他最喜愛的慈善機構。我該如何撤銷這項遺囑？",
-          "summary": "「我的兩個哥哥一生都在與精神疾病抗爭。」",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-          "publishedAt": "Tue, 29 Dec 2026 23:40:00 GMT"
+          "title": "台股年底封關前承壓！早盤一度跌逾400點 38K關卡面臨考驗 - Yahoo股市",
+          "summary": "台股年底封關前承壓！早盤一度跌逾400點 38K關卡面臨考驗  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQSDJQZ1pLeUVTdlc4UG9Nc1J4S1dJcVYyNmRSNlJxUXlwcDNvNEtNa2FvUE83QjZGekNMejBhX0tNVVp1R0dVU3lHRHlFSEt2VmlIS2NEU095VGUxUTFSaEZ3S09ZRHcxUDg1bld4NzZudnRhTldyTUpMRkw1b0pBQWk2VXNxY25QNE5sNFU3OVlDaW1EaUhJNDJmTTdiN1lSSFljWVdOYzdlcDgtX0xyUk5HbG5WZUJsZkVJZWZGYUhVLWhvUW1iNDZjRFZhYS1kNGtwYlpkRDM0eW9TM0Z4X2llZmhiNDVwWXd4ZzI5X1F0RFJuR0xqX0Z4SDRnVUpyTHVnNjg5bGs0dGQ1NHpHVlNmeDdHcXBleklHRTJJZENJOFdDOC1hRGF2dG81RHozVks2UWNMSW5FOTN4MVREREFJblMtNWpHNWdqNkFteVdiLW5FQnhpYnhZVGg?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 01:59:01 GMT"
         },
         {
-          "title": "人工智慧領域的頂尖執行長將與新一屆由民主黨主導的國會正面交鋒。為什麼更多的安全規定可能對大型科技公司有利。",
-          "summary": "一些專家認為即將舉行的聽證會只是「政治表演」，而另一些專家則認為，新的 AI 安全法規實際上可能透過提高競爭對手的成本來幫助大型科技公司。",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-          "publishedAt": "Tue, 29 Dec 2026 23:11:00 GMT"
+          "title": "【2026台股ETF總體檢】人氣王TOP 10出爐！0050激增213萬多人穩坐冠軍 - Yahoo股市",
+          "summary": "【2026台股ETF總體檢】人氣王TOP 10出爐！0050激增213萬多人穩坐冠軍  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNclJ1X1ZSRnFBNTFWN2VDTUlkOExwSWkxNzA5Y2h4OGk4M1lKUjlRZkNFcjZkWExrd05Zd1k0bUdYTEQ4ZE4yZU51T3VFMlJ6UUtXSF9YOENqajMtUnRfdlhIWUdvMmczZmNjRFdfM3hCVWdKYy1TNkpyOGJtT29URTVzaHdld0tCUVc3WnpCbUh2azg5N0kxVWM0cUJvOGgyeDFjQnFNdWJpNV9sU0NmMXFodFdQWHJkU01yanpzRzl5Xy1QY0paSEhWUzFhTEJ3QjR3ZFpxN3FzMFozd3Q1YkZha281dGt2WjQ0R282U0wxUzNiazd2SUtOWGIwSUZsTjBna3YwaHFVQ04yd0xfbHpXbDUxLUFPek5fT0EwMG84bUM2WktrX1FieTJtSGNaX09nYVZsMDl6QWFvdGxxUUVkRmpnLTBzeUtiUFdSdkZGcldXb29aRktBeURubUE2ZWQ0NW1mN254aURxcHRJMFRHMkRzclcyZ1pvdmlR?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 02:06:03 GMT"
         },
         {
-          "title": "道瓊指數與標普 500 指數自 2025 年 4 月以來首次出現「死亡交叉」",
-          "summary": "「死亡交叉」通常是一種落後指標。但分析師認為，這仍然值得關注。",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-          "publishedAt": "Tue, 29 Dec 2026 21:12:00 GMT"
+          "title": "美空襲古巴嚇趴美股！四大指數全收黑 台積電ADR跌1.56% - 壹蘋新聞網",
+          "summary": "美空襲古巴嚇趴美股！四大指數全收黑 台積電ADR跌1.56%  壹蘋新聞網",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSU9YVGVaUjMwX2E1RlZIS1hxNjI3MGMybnltRFNZS2ZER05ubG5kVHp2azZkM2pQd1JZMEtiZFc1LXZKUy1hZ3lKNkc3TWpaakdsdGIyc1FqMkVkaXdzR3FYMk4wZEFnMUttTVkwdXdzY1hXWEhVakRBUjVfSkQ4akVB?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 23:09:00 GMT"
         },
         {
-          "title": "贈與 $19,000 的免稅額聽起來很簡單——直到家人期望和附加條件成為阻礙",
-          "summary": "贈送年度現金禮物是退休規劃的常見做法，但請謹慎行事。",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-          "publishedAt": "Tue, 29 Dec 2026 19:33:00 GMT"
+          "title": "【Yahoo早盤】反彈又沒力？台股一度跌400點拚守3萬8 分析師白易弘：收小跌機率高 - Yahoo股市",
+          "summary": "【Yahoo早盤】反彈又沒力？台股一度跌400點拚守3萬8 分析師白易弘：收小跌機率高  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxQWEJCTEs5UzhQdzJEYjI3SGxsSlhxTGJhNGZEUTRqY1dDTUduSmxfVGNYSWZYcTNpcjMwd0ttQmFIRmFnRy1BWkpZWU9LQjZUZmFHVWlzVUp0eUYxZDhiRHE2UDMxTTdXTEVXaVJsMVFuVWc0blRSdTN4dFU4QXdqbXhoMldZd3hTYzRSVndsZEFJV2xCcDljN2pwS3ZuZ0JrenZoOEJRNXVwbUV0cTVhSi05UHRocUh0Tzh3cG9SSG94Y0NxNU40RzA0UXhnMzBHb2VfVWFPbFYzSDlQZnFYemN4eVFoTVB3YVVwTVU4a0Vac3JEaEt1NktQZkY0cWNjS2hhNEhtaEFGdUlpcmswTktKUTZHU3dxTlJLYzRnSUxjMHRLV09xWlVzei1JS2dYdTNIOWx6UzVUSGd4dldZUUI3ZVMxQWc2R2U0bE1HQ25GOFA2QUItYVQ4UF9pampVZC1jSTk5T1pjN2VBVzl0OXQ4VURTR3VFVEFURHlxOWhObVIwUjRRcXJTTjVXcTBlMVpWOFQyVjMtOTQzTXpobE91U0JPY2d6Tk1sdzhMLVBtLUdEUFktMFpYMzJUU2UwM0drUkNRdjB0b2wzWFFkQUNER1BFcUlOdHpsajRkRC1TaU5kWFRTV1BR?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 01:38:42 GMT"
         },
         {
-          "title": "成長但放緩：一位投資組合經理對 2027 年經濟與市場的預測 - Barron's",
-          "summary": "成長但放緩：一位投資組合經理對 2027 年經濟與市場的預測  《巴隆週刊》",
-          "source": "Google News Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR29ORnRYdHY0M0JRY1VEYUxVN3gyaktMR1FIX2ZPc29Sd3NkZS1oYTZUTnFaMlBIWko0Y3Eyc21VZFdpWmY3bU9XZG1tUG1tdjlrbmUzbXM3TGFtYWxEWkk4bjVhSVc0ZlZ3YkMzU0llZ3ZSN0I5c2ZmUFRtSUY3OVhnTTJVOTRkMms3X2pfamVYb0FDcmVWUGg0Uy1lQQ?oc=5",
-          "publishedAt": "Tue, 29 Dec 2026 20:43:00 GMT"
+          "title": "外資買超也沒用？面板雙虎反彈熄火一度跌逾2% 分析師：建議先減碼 - Yahoo股市",
+          "summary": "外資買超也沒用？面板雙虎反彈熄火一度跌逾2% 分析師：建議先減碼  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNMVJtLW9uODA1bXpQekVpc0NCVXdvb2NjMGUxZXpvanR0TVU1Qlozdk50NWVpOEEwdlp5M3dwbUZZNWdtbzZBWExJRlo4dWlKYm9EUllwQWlEOW5HQmlQaDdRR2Fnd29fRW5nOTFpYXZkZ0FSV2puRkdCT1RjbV9lRlhQNzZEWjB2dWw4LWxoV25jNkZCTFQ1T1lWR3AtWFZ0bldDd1ZiMGczZThUY0pDZ0Qwd2NuWTV2SmNiaUdJb0k2aXNHQ1M0WHdNVUl0Yl93U01LV3hjc3p3X0U0VG1nLW04NGc1T2JWQ055QkZWM3lyZVNzTTdFTjZyR1dKaFc2NkJrVmNVNmZDd09hRHNKemREUG93bDd5aUhmNTlmMjF4T1JJQm5ZZEVTWlAzRGc3akJYUGxVTFFoVTE2Y3ZxSWhoR2llYW1xUkRubFQ1UjRzdF9vaEtsRHNtT1dQNGJuVkh0RUxja2JJQ041NVRtaGJBVVl0WEF4TmpiUGlJQVNkYjFxWTZwdUx3V0hTOWltRUEzakFMX1UweTJSMGpvdXhIWkNUM004RnFlaEMyVktzZ01KSzlNbmxB?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 02:02:23 GMT"
         },
         {
-          "title": "勞動法規增加，就業機會減少：2027 年的趨勢 - 雅虎財經",
-          "summary": "更多勞動法規，更少工作機會：2027 年的趨勢  雅虎財經",
-          "source": "Google News Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDRfME91Tmg0YWZ1RmpkQktnOG5Rdk1UY2Uxdi1CSXpPTC1RT09lM3FrNFI2ZUN3b1NZakwwQ0NCcUlEOGZtaHBxZFpyeFJhdnYxVlA1SkE3ZWY2Y3lmWmxuWlZZM1FxZW1uQVZfYVFaZmk5TGI0QmtpWk9QQVlFUDB6ZVpOb01SOGlvN3lQTTBubmNPWHVObkdB?oc=5",
-          "publishedAt": "Tue, 29 Dec 2026 20:00:45 GMT"
+          "title": "封關前夕傳資安危機！台積電跌破月線、市值苦守55兆元 分析師：等2000元以下再撿 - Yahoo股市",
+          "summary": "封關前夕傳資安危機！台積電跌破月線、市值苦守55兆元 分析師：等2000元以下再撿  Yahoo股市",
+          "source": "Google News 財經",
+          "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxQeHU4NUU1WHl3d1dRNjNGNnpUQWxWQ0RnbG9kX3I0bG1wS2VMMFd1NGFnVk94Xy0yc1V0X1pDRUxMRVdTRG5pcXd6QjdhXzNkNGh5dENYc0hkMmhpbU0wYWtPajlBX0tOT0RUc3hvQVVEUjRJUjMyY1FpNk1XY0p2bmZiS1QyZy1PaGlmZG1HN1NEM3BMREdEQlVRck5NQnpSSncxX3BEZGpBd3l6QkhIanhlMDFXbnIweE96Mk5vSE1XVV8wUmFiMFVZbl94NnNUazM0SUtCcTVNVC1qZ3g4aVQ1NVU2NWhJLUtTRjVhZ3NtNnNfcXhoN2g0RURRS25RcHNibUFDcHF6ODdTLWZOcU9jaXJQSlo5WUh2cVRfTGlmRmxqdnM5NzR5N3dtZXF3bEtGMjIxNmktQWR3MVRLcnpZNGxvR2tRNEtERGNYaEZnNElQT0FPeEMtMjFTa2Q0WWMxNzA4aUNKNktVS1V1Z0FlNW1NSjA3MHlaTWJTTjZzQUQwMkJQdGxtWDc3bkFDbFNWUjhBRGRONG10am5RTUU0SjNqRUFJQlVoRTFQaTBlSEZhN2JLbVNMeVU4c2pMdnZwaFI2ajdmdktIMm9ZMGVEejdnNXU3ZUJOa3pvTUV3ckZWOHNFMVRZc2hqTE1zQmRxelJyQXhuTW11?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 01:23:51 GMT"
         }
       ]
     },
@@ -27343,60 +27400,60 @@
       "categoryName": "大中華新聞",
       "articles": [
         {
-          "title": "2026中國新聞年終盤點：文旅篇/文化「新三樣」組團出海 「China Travel」成尋常風景 中國文旅萬象生輝 走出去也引客來 - 大公文匯網",
-          "summary": "2026中國新聞年終盤點：文旅篇/文化「新三樣」組團出海 「China Travel」成尋常風景 中國文旅萬象生輝 走出去也引客來  大公文匯網",
-          "source": "Google News 中國",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWcFAwZ19raEFKbTNVTllaQ1JOSS1XOWtrczdzTWo1bllXMWJJcW1peWZrWDB5UjNaUGYwNlN0Qi14NGgweG5CVlNnWnh6Z0gyQTB0cjBxU2Z0cldpV3g2YnJkLWF0Vk45SXlpbDUtUGkyc1Nv?oc=5",
-          "publishedAt": "Tue, 29 Dec 2026 20:13:01 GMT"
+          "title": "促兩岸融合 福建再推19項措施 - 翻爆",
+          "summary": "促兩岸融合 福建再推19項措施  翻爆",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTV0Vk0xN0VqMU5UNUVkVk1sZzZheFdSZ2FUT0kyc1p6c3hsNS02WjBrM2xRa1N0THdUd185TFJRLW5kS3BSaHpyTWZfckE4TExkT1prV096ZjFZMWIwZmdPa0tLSjI1VlEtc29kRmtDX1Y2R09yWGN2MjktSzRYUUcxNjRvYnM0?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 21:33:41 GMT"
         },
         {
-          "title": "中國多城收緊跨年活動 廣州、西安、泉州與開封加強控管，商場節慶亦見縮減 - Seattle Chinese Times",
-          "summary": "中國多城收緊跨年活動 廣州、西安、泉州與開封加強控管，商場節慶亦見縮減  Seattle Chinese Times",
-          "source": "Google News 中國",
-          "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNcWlRR1FYQU92M0U3bW5ac2ZzQlZGV0UwcXp3SUhKQXBBRmFNN3otemxWcWN0b0lhanhIdkp5RFNoaWl5cVJYSkRSRGw3SDlrRy1nMjFuZ0s1bm9nR3pPZHF2X1dFaTZHODVwV291SUFwa2J4RnFwQlBobE5fUGtjbUVUZ2YzemlqT1RzSlpsUHBVOXVRN3FzZkpxNGVyQ3p6dS1HMU9uUnpYZ3lRdUt6OEJBdXFTa1NiSGY4S0VfY3JVTEJsaTkwUVlOMlZsYlJrYlBWM0hHdGdyVHB3ODJMWlZrWUZjV0wzRzhuWGZpbkdnVWUycXM4VHZEaWozV1Y1bTctT1JDcFBEZGdJRGJwdTJGUzF0dl96OXFTMktkZnl2UVJ6TzM2VTRtNHc1YW9MZGlRX3Z3TjNsd1hvbUYxcG5icWxhMXpWcUEzYlNsODRkakF5elRKSEVxRUNNWU10?oc=5",
-          "publishedAt": "Tue, 29 Dec 2026 18:20:01 GMT"
+          "title": "多國民眾抗議美國對古巴發動軍事行動 - 中國評論新聞",
+          "summary": "多國民眾抗議美國對古巴發動軍事行動  中國評論新聞",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16N3N6d1Nvd1dqT1ZDeGpNTWVIbXdGYjZkZGNDcndsbEVwaHV6WnF5ZHhYLWNvLVV5OEJCOFhOT1JCRUJadE8xcm8xUnVsb0YxVDJCR0hsaEJhWWVoLXB3M1ln?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 23:50:32 GMT"
         },
         {
-          "title": "中國氣象部門預警：跨年會很冷 多地恐降溫逾10℃ - 世界新聞網",
-          "summary": "中國氣象部門預警：跨年會很冷 多地恐降溫逾10℃  世界新聞網",
-          "source": "Google News 中國",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpb2ZJQ3hIR2FaT2s1WU1rV29PYk12T3dVeEpmS2FzY3FodW16dzVfcG5FYWZNRFgwVHE1anZqRHJmSVVsT0VEVUgtUl9ha2FmZEpPM012M3dkNF81OFNMcnUzTGRrXzDSAWdBVV95cUxQaW9mSUN4SEdhWk9rNVlNa1dvT2JNdk93VXhKZkthc2NxaHVtenc1X3BuRWFmTURYMFRxNWp2akRyZklVbE9FRFVILVJfYWthZmRKTzNNdjN3ZDRfNThTTHJ1M0xka18w?oc=5",
-          "publishedAt": "Tue, 29 Dec 2026 17:31:51 GMT"
+          "title": "民調：美國民眾對軍事打擊古巴“極不歡迎” - 中國評論新聞",
+          "summary": "民調：美國民眾對軍事打擊古巴“極不歡迎”  中國評論新聞",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjS0FDSGQ2SzVDek11VW9NeG9TWDZXSXNzc05uSWh6LTVtYmJ2dVZjcEpjRmF2VE5DTnozeVk3YlpYQ3ljQ3Y4QUNYVGR0dW1fdDgtTHJkUWwxZXAtZGxlUHdR?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 01:31:39 GMT"
         },
         {
-          "title": "中國驚悚撞人畫面瘋傳！熱搜竟「秒消失」網翻牆怒轟：什麼事都要壓... - Yahoo新聞",
-          "summary": "中國驚悚撞人畫面瘋傳！熱搜竟「秒消失」網翻牆怒轟：什麼事都要壓...  Yahoo新聞",
-          "source": "Google News 中國",
-          "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxONXlDVnJzVjlFdmRVc0NmZlVERmVsSk5xdVNLX0VVUllnZnUwcGtqQVFiUFBwU19hVGFDU0dybVVJM3N6SktRUWFZZnpBaWU2Szc4amNYZmNMRWVOczdvZkI2Z093ZjVua3RKajJLdl9HMTAxcXZfSTMzMUYtaWNfVTJJYV9oZDZ6R3dEOG5LZ0JxNTJjQ2JkdkdmSWRQZTd3UkZ0RXczUXA5SzZxY1lJWl9xYjhVdlpzYlRGcllxT2FMaGloMHdIRW40QUpnR1VRbGRoeWhXN1dxZHNXcGlrWTVNSGhlbTN4RVR6dEc4cThmUGlsWE9oOEhUNnhRUUltSkNuaFY2WUUxSEgyV0Z5SjZPQm9mYWNCc09icmFDRG0zZWpabjMzWTk3THk1V3htRnp1TnZNTFpwSGRkNC1YMDhJeTdTVDFZTVpYb3lOQ3ZsQTFmdzJvNGtyLUVWakswQkd4T0ljdUc3b1ZzdW5KOE5DWHV5OHpmQ2F2WHhtSGQta1BvVmw2Sk85c2M5LUIyY0o1YVNiOGpBWThR?oc=5",
-          "publishedAt": "Tue, 29 Dec 2026 07:52:39 GMT"
+          "title": "特朗普打古巴 台灣不安？美學者：台大選影響更大 - 中國評論新聞",
+          "summary": "特朗普打古巴 台灣不安？美學者：台大選影響更大  中國評論新聞",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HUFNTTFpERi1HaEV5ZDlTU0Fsc0pob05QMF96TFhyLWJlUHp4SUxodnd0UFpTbmdDN1JnQzBfa2pUM3ZGTVdqWHJQRkc3SmotYmxOdmkyMWVkZEVkcENIUERn?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 20:27:43 GMT"
         },
         {
-          "title": "8成演員恐丟飯碗！中國影視寒冬來襲 橫店慘淪「空店」內幕曝光 | 三立新聞網 - LINE TODAY",
-          "summary": "8成演員恐丟飯碗！中國影視寒冬來襲 橫店慘淪「空店」內幕曝光 | 三立新聞網  LINE TODAY",
-          "source": "Google News 中國",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hWjJGTU5zY3djTUVqZHhweE92S1VuOURqWDI2QjduOVZDbVRDR0JzdEJUN1RTbW5OcDJocVVWNGhaUUcwQmRaampaZXNQak8yMkpUNDd3?oc=5",
-          "publishedAt": "Tue, 29 Dec 2026 09:09:51 GMT"
+          "title": "國際法專家：應警惕日本擴軍備武動向 - 中國評論新聞",
+          "summary": "國際法專家：應警惕日本擴軍備武動向  中國評論新聞",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpNjFrZjF6WS1MajdKdjcwS1FLVEpYZ0ZmSWozaElYcmZFZ2V3eTh2V0d6N1UzVWxmeVU0YTBLZFlxaE5VZXRsUUptb0RvRjI0bEdsYzFENGVMNEh4OXVSWWhn?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 23:50:06 GMT"
         },
         {
-          "title": "自由開講》從央視主播到階下囚：成蕾揭中國新聞管制與拘押經歷 - 自由評論網",
-          "summary": "自由開講》從央視主播到階下囚：成蕾揭中國新聞管制與拘押經歷  自由評論網",
-          "source": "Google News 中國",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44MzBiWF9feUUzRmp6bWZjWC1NMGZtc3hkMlplZzFiNTAyVTRwOHhzcnFEQWR4TTBEeUFIWUpUcVN2OFhLUXVZcmd0LTJpeFF4cmFXX0h1aE9lZHdPS2lRb0VB0gFnQVVfeXFMT2tuRDRMVTZwM3A2QW1oNTdKSlJpc3BuTzY1SFBHWTRxYkFBeFlyeHcxWHJWdjZPT2FWOFdLaDdTVmtBcTh1b3R5Q2JMVGQ4T0ZiQ2Y3SjJVZjZqaElBVDBNU3JpbTJSOA?oc=5",
-          "publishedAt": "Sun, 13 Dec 2026 08:00:00 GMT"
+          "title": "特朗普稱美古正在談判 進展“非常順利” - 中國評論新聞",
+          "summary": "特朗普稱美古正在談判 進展“非常順利”  中國評論新聞",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14M2RrZVR2eFZjRlJaREhRNTJac2ZzZGZweXBLVjFLcUlHNmNrLVotV3E0OEpfN3lRWERxbjNuYUtPV29CZ3RMS3RGc253REhqTUpFSW1ZX0xVM2tueVZEa0F3?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 01:32:26 GMT"
         },
         {
-          "title": "中國「這產業」遭重擊！被AI搶飯碗 8成恐失業 - TVBS新聞",
-          "summary": "中國「這產業」遭重擊！被AI搶飯碗 8成恐失業  TVBS新聞",
-          "source": "Google News 中國",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzMVNsUTIyeDREa21DMjBacWpCMHB2ck9WakpvVzRDajNnWWJMdlNoRW1rTUcxWFdHSTBQS0l4Z2JYdkZUTXZFWVFIaV9Ydzg?oc=5",
-          "publishedAt": "Tue, 29 Dec 2026 05:24:00 GMT"
+          "title": "跨海峽的「抬棺」與「栽柳」：謝明輝左宗棠、劉錦棠主題詩詞及兩岸唱和的文化政治解讀 - 品傳媒",
+          "summary": "跨海峽的「抬棺」與「栽柳」：謝明輝左宗棠、劉錦棠主題詩詞及兩岸唱和的文化政治解讀  品傳媒",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6VXVWQTFPd0pLb3ZvMHN3VDdEQ0FOekl3Nkhzd0ZraGZMZ3RmVENMRGp1eUNMbTdRSUVPWm5iNllCTkZJN00wcmYwLVVLVVk?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 01:47:34 GMT"
         },
         {
-          "title": "梁傑財家屬將返中國　告知梁母兒子死訊 - 經濟日報",
-          "summary": "梁傑財家屬將返中國　告知梁母兒子死訊  經濟日報",
-          "source": "Google News 中國",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lYlZ6MDJVWVppbmJva1plc2xhdlc2aXVFcTJzRFc1d3ZpSXM4X1dlS19TRjlGMWtEMGdYUlphNnFTWVNjOEZrODN4WDh5Uk43QzNZQjNucVF0QdIBX0FVX3lxTE1PR0NtWTBKMFkxQWI2eEE3c3dkQ18wZEVEdGpVVzVEeWdocEJEOFdSYVdTOHF4VDhBUzNiWFM0TFVMSnY5RjRCWExYeE55UU9lSG82dm0zd3lnbUtzNkZJ?oc=5",
-          "publishedAt": "Fri, 25 Dec 2026 08:12:25 GMT"
+          "title": "羊年國運罕見抽出中下籤！陽明山姜太公道場示警：台灣恐陷3大處境 - 三立新聞",
+          "summary": "羊年國運罕見抽出中下籤！陽明山姜太公道場示警：台灣恐陷3大處境  三立新聞",
+          "source": "Google News 台灣兩岸",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QRXB6T2RIX0E4SFRTTUVpdldKQWdmeERKZE1uZVhDenkzcTdqSlNIOFpnNHJUYUhGMFAwZVN5eE45T3Fobl9oVdIBTEFVX3lxTFBSeHhwMWpwQWVpNFl5ZU82aXFRSy1jN3hBQ05aOVF5alc0Zk9keHYzUEhUaWp5d014c3B6WGt2dFk4Z0RoRnNYaUx2UXE?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 22:54:00 GMT"
         }
       ]
     }
